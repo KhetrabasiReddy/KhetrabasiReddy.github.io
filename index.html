@@ -1,0 +1,2047 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khetrabasi Reddy (GK) · Compliance Analyst, SAP GRC</title>
+<meta name="description" content="Khetrabasi Reddy (GK) is a Compliance Analyst in Bangalore specialising in SAP GRC Access Control, Process Control, SAP IAG and BTP identity services.">
+<meta name="author" content="Khetrabasi Reddy">
+<meta name="theme-color" content="#0A0F1E" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F6F3EC" media="(prefers-color-scheme: light)">
+<!-- Social sharing. Once hosted, change og:image and og:url to full https:// addresses. -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Khetrabasi Reddy (GK) · Compliance Analyst, SAP GRC">
+<meta property="og:description" content="Access granted. SAP GRC Access Control, Process Control, SAP IAG and compliance by design.">
+<meta property="og:image" content="gk-1.jpeg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Khetrabasi Reddy (GK) · Compliance Analyst, SAP GRC">
+<meta name="twitter:description" content="Access granted. SAP GRC Access Control, Process Control, SAP IAG and compliance by design.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A0F1E'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='700' text-anchor='middle' fill='%23D4A94F'%3EGK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Khetrabasi Reddy","alternateName":"GK","jobTitle":"Compliance Analyst","address":{"@type":"PostalAddress","addressLocality":"Bangalore","addressCountry":"IN"},"sameAs":["https://www.linkedin.com/in/khetrabasi-reddy/"]}
+</script>
+
+<script>
+/* Runs before first paint: applies a remembered theme and skips the boot screen on repeat views. */
+(function () {
+  var h = document.documentElement;
+  try {
+    var t = localStorage.getItem('gk-theme');
+    if (t === 'dark' || t === 'light') h.setAttribute('data-theme', t);
+    if (sessionStorage.getItem('gk-boot')) h.classList.add('no-boot');
+  } catch (e) {}
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) h.classList.add('no-boot');
+})();
+</script>
+
+<script>
+/* =====================================================================================
+   SITE DATA: edit everything about the site here.
+   -------------------------------------------------------------------------------------
+   The role-map graph, the control dashboard, the access path (timeline), the case files
+   and the Ask GK chatbot are all generated from this one object.
+
+   TO PROMOTE A ROADMAP MODULE TO A SKILL (for example Risk Management):
+     1. Cut its { ... } block out of `roadmap` and paste it into `skills`.
+     2. Give it a `level` (1 to 3, see `levels`) and, if you like, some `items`.
+   It then appears as a live control in the dashboard and an unlocked node in the graph,
+   and leaves the pending milestones on the access path. No layout changes needed.
+
+   RULE: never write an employer, company or client name anywhere in this file.
+   ===================================================================================== */
+const GK = {
+
+  profile: {
+    name: 'Khetrabasi Reddy',
+    alias: 'GK',
+    title: 'Compliance Analyst · SAP GRC',
+    location: 'Bangalore, India',
+    tagline: 'I turn complex access and control landscapes into frameworks that are secure, audit-ready and simple for the business to run.',
+    email: 'reddykhetrabasi@gmail.com',
+    linkedin: 'https://www.linkedin.com/in/khetrabasi-reddy/',
+    linkedinLabel: 'linkedin.com/in/khetrabasi-reddy',
+    startDate: '2024-08-01',                    // used for "Aug 2024 – Present" and the live duration
+    photo: 'gk-1.jpeg',                         // hero photo (replace the file or change this path)
+    photoAlt: 'Khetrabasi Reddy smiling, wearing a white polo shirt',
+    photoCrop: { zoom: 2.82, x: 0.302, y: 0.375 }, // zoom level and focus point (0 to 1) for the circular crop
+    candid: 'gk-2.jpeg',                        // shown only inside the hidden audit log
+    candidAlt: 'Khetrabasi Reddy seated at a cafe table, looking to one side',
+    sealText: 'ACCESS PROFILE · COMPLIANCE ANALYST · SAP GRC SECURITY & GRC CONSULTANT · ',
+    phrases: ['SAP GRC Access Control', 'Process Control', 'Identity & Access Governance', 'Compliance by design']
+  },
+
+  /* About: three panels that morph into each other as the visitor scrolls. */
+  about: [
+    { key: 'Story', title: 'Why compliance',
+      text: 'I graduated with a B.Tech in Computer Science in 2024 and moved into SAP GRC and compliance, drawn to the point where technology meets risk and governance. I enjoy turning complex access and control landscapes into frameworks that are secure, audit-ready and simple for the business to run. Each project has strengthened my belief that good compliance builds trust, not paperwork.' },
+    { key: 'Method', title: 'How I work',
+      text: 'I set high standards and hold myself and my team to them. I work in a structured, detail-focused way, aim to get things right the first time, and explain the reasoning behind every control so everyone understands why it matters. I currently lead a team of four, where I focus on clarity, accountability and steady growth.' },
+    { key: 'Direction', title: 'Where I’m heading',
+      text: 'Over the next two years, I’m deepening my expertise in SAP Risk Management and Audit Management to cover the full GRC spectrum. Longer term, I want to grow into a GRC architect or consulting lead. That means working closer to the business, shaping compliance strategy and helping organisations build control frameworks that scale.' }
+  ],
+
+  /* Gauge labels for skill `level`. Shown as words, never as percentages. */
+  levels: { 1: 'Foundational', 2: 'Hands-on', 3: 'Core strength' },
+
+  /* Current skills: each becomes a control module in the dashboard and a node in the graph. */
+  skills: [
+    { id: 'ac', name: 'Access Control', short: 'Access Control', level: 3,
+      note: 'My core strength: two end-to-end implementations and a support engagement.',
+      items: [
+        { name: 'ARM', desc: 'Access Request Management' },
+        { name: 'ARA', desc: 'Access Risk Analysis' },
+        { name: 'EAM', desc: 'Emergency Access Management' },
+        { name: 'BRM', desc: 'Business Role Management' }
+      ] },
+    { id: 'pc', name: 'Process Control', short: 'Process Control', level: 2,
+      note: 'Turning manual controls into automated monitoring on a large SAP S/4HANA programme.',
+      items: [
+        { name: 'CCM', desc: 'Continuous Control Monitoring' },
+        { name: 'Automated controls', desc: 'Manual controls converted to automated ones' },
+        { name: 'MCP', desc: 'Manual Control Performance' },
+        { name: 'MTOE', desc: 'Manual Test of Effectiveness' },
+        { name: 'Self Assessment', desc: 'Control self-assessments by control owners' },
+        { name: 'Control Design Assessment', desc: 'Checking that a control is designed to address its risk' }
+      ] },
+    { id: 'iag', name: 'SAP IAG', short: 'SAP IAG', level: 2,
+      note: 'Cloud Identity Access Governance, with hands-on contribution to an implementation.',
+      items: [
+        { name: 'CBR', desc: 'Candidate Business Roles' },
+        { name: 'Access Analysis', desc: 'Access risk analysis in the cloud' },
+        { name: 'PAM', desc: 'Privileged Access Management' },
+        { name: 'User Campaign', desc: 'Access review campaigns' }
+      ] },
+    { id: 'btp', name: 'BTP Admin and IAS/IPS', short: 'BTP · IAS/IPS', level: 2,
+      note: 'Administration of SAP BTP and its identity services.',
+      items: [
+        { name: 'IAS', desc: 'Identity Authentication Service' },
+        { name: 'IPS', desc: 'Identity Provisioning Service' },
+        { name: 'Cloud Connector', desc: 'Secure link between cloud and on-premise systems' }
+      ] },
+    { id: 'sec', name: 'Security & Authorizations', short: 'Security', level: 2,
+      note: 'The role and user foundations that every access control rests on.',
+      items: [
+        { name: 'SU01', desc: 'User maintenance' },
+        { name: 'PFCG', desc: 'Role maintenance' },
+        { name: 'SU53', desc: 'Authorization check analysis' },
+        { name: 'SM20', desc: 'Security audit log' }
+      ] }
+  ],
+
+  /* Roadmap: NOT current skills. Shown as locked modules, locked graph nodes and pending milestones. */
+  roadmap: [
+    { id: 'rm', name: 'SAP GRC Risk Management', short: 'Risk Mgmt', status: 'Access requested',
+      note: 'Next on my learning path, to extend from access and controls into enterprise risk.' },
+    { id: 'am', name: 'SAP GRC Audit Management', short: 'Audit Mgmt', status: 'Access requested',
+      note: 'Planned alongside Risk Management, to cover the full GRC spectrum.' }
+  ],
+
+  /* Experience: one continuous access path with milestones, in order. */
+  experience: [
+    { role: 'SAP GRC Consultant', area: 'Access Control',
+      text: 'Two end-to-end implementations, one support engagement, a full role redesign and FUE licence optimisation.' },
+    { role: 'Compliance Analyst', area: 'SAP S/4HANA Process Control',
+      text: 'Converting manual controls to automated CCM controls on a large SAP S/4HANA programme.' },
+    { role: 'Team Lead', area: 'Access Control, Process Control and IAG',
+      text: 'Managing a team of four across Access Control, Process Control and IAG, with a focus on clarity, accountability and steady growth.' }
+  ],
+
+  /* Featured work: each becomes a case file and a node in the graph. Review this copy and sharpen it. */
+  projects: [
+    { id: 'p1', code: 'AC-IMPL-01', short: 'AC implementation I', type: 'Implementation',
+      title: 'Access Control implementation, end to end',
+      problem: 'An enterprise SAP landscape needed one governed way to analyse access risk, handle access requests and control emergency access.',
+      approach: 'Delivered SAP GRC Access Control end to end, from design and configuration through to go-live.',
+      outcome: 'The first of two end-to-end Access Control implementations I have delivered.',
+      result: 'Delivered' },
+    { id: 'p2', code: 'AC-IMPL-02', short: 'AC implementation II', type: 'Implementation',
+      title: 'Access Control with an SoD ruleset for SAP S/4HANA',
+      problem: 'An SAP S/4HANA landscape needed Access Control in place and a segregation of duties ruleset to measure access risk against.',
+      approach: 'Designed the SoD ruleset for SAP S/4HANA and delivered the Access Control implementation end to end.',
+      outcome: 'A second end-to-end implementation delivered, with the S/4HANA SoD ruleset in place.',
+      result: 'Delivered' },
+    { id: 'p3', code: 'AC-SUP-03', short: 'AC support', type: 'Support engagement',
+      title: 'Access Control support and a full role redesign',
+      problem: 'A live Access Control system needed steady support: firefighter issues to troubleshoot, a ruleset to tune and a role structure due for a rethink.',
+      approach: 'Troubleshot firefighter (emergency access) issues, tuned the ruleset and redesigned the role structure.',
+      outcome: 'The entire role structure was redesigned, alongside ruleset tuning and firefighter troubleshooting.',
+      result: 'Role structure redesigned' },
+    { id: 'p4', code: 'PC-CCM-04', short: 'CCM automation', type: 'Process Control',
+      title: 'Manual controls converted to automated CCM',
+      problem: 'Controls on a large SAP S/4HANA programme were performed manually, including checks for vendor master changes that bypass MDG.',
+      approach: 'Converted manual controls into automated Continuous Control Monitoring (CCM) controls in SAP Process Control.',
+      outcome: 'Around 30 manual controls now run as automated CCM controls.',
+      result: '~30 controls automated' },
+    { id: 'p5', code: 'PC-SUP-05', short: 'PC support', type: 'Support engagement',
+      title: 'Process Control support',
+      problem: 'A live SAP Process Control system needed steady support to keep its controls running and being tested as designed.',
+      approach: 'Supported Process Control across manual control performance (MCP), manual tests of effectiveness (MTOE), self-assessments and control design assessments.',
+      outcome: 'Ongoing Process Control support delivered alongside the automation work.',
+      result: 'Supported' }
+  ],
+
+  education: [
+    { title: 'B.Tech, Computer Science', year: '2024', note: 'A computer science graduate who chose compliance over code.' }
+  ],
+  /* Add certifications here when you earn them, e.g. { name: '...', year: '2027' }.
+     They then appear in Education, in the graph and as approved milestones on the access path. */
+  certifications: [],
+  learningNote: 'I build skills on live projects first. SAP GRC Risk Management and Audit Management are the next modules I am working towards.',
+
+  /* Achievements: `from` makes the counter run from that number to `value`. */
+  achievements: [
+    { value: 2, label: 'End-to-end SAP GRC Access Control implementations delivered' },
+    { value: 30, prefix: '~', label: 'Manual controls converted to automated CCM controls' },
+    { value: 4, label: 'Team members I lead' },
+    { value: 83, from: 447, suffix: '%', label: 'FUE licence consumption against contracted entitlement, optimised down from 447%' }
+  ],
+  highlights: [
+    'Redesigned the entire role structure for an Access Control support client.',
+    'Contributed to an SAP GRC Process Control implementation and an SAP IAG implementation.'
+  ],
+
+  offClock: {
+    piano: 'A childhood dream I have finally started. I recently picked up a keyboard and I am learning piano by ear, purely for fun.',
+    typing: { average: 80, best: 110,
+      sentences: [
+        'Good compliance builds trust, not paperwork, and every control should explain why it matters.',
+        'Every role has a purpose, every access has an owner, and every exception leaves a trail.',
+        'Zero conflicts found, access granted, and the audit log shows exactly who approved what.'
+      ] },
+    shelf: [
+      { kind: 'Film', title: 'Interstellar', tag: 'Realistic sci-fi' },
+      { kind: 'Film', title: 'Inception', tag: 'Realistic sci-fi' },
+      { kind: 'Film', title: 'Baahubali', tag: 'Telugu action' },
+      { kind: 'Film', title: 'RRR', tag: 'Telugu action' },
+      { kind: 'Film', title: 'Salaar', tag: 'Telugu action' },
+      { kind: 'Reading', title: 'Fantasy', tag: 'Novels' },
+      { kind: 'Reading', title: 'Time travel', tag: 'Novels' },
+      { kind: 'Reading', title: 'Sci-fi', tag: 'Novels and comics' }
+    ],
+    shelfNote: 'I’m drawn to realistic sci-fi, and as a proud Telugu movie fan I never miss the big action-packed films. I’m also an avid reader of fantasy, time-travel and sci-fi novels and comics.'
+  },
+
+  /* Rules shown in the hidden SOD scan (Easter egg). These are generic textbook segregation of
+     duties conflicts, not taken from any client ruleset. Each line is one box in the scan:
+     add, remove or reword freely. Codes (P2P-01, P2P-02 ...) are numbered automatically. */
+  sodRules: [
+    { code: 'P2P', rules: [
+      'Maintain vendor master and process vendor invoices',
+      'Maintain vendor master and run payments',
+      'Maintain vendor bank details and run payments',
+      'Create purchase requisitions and approve them',
+      'Create purchase orders and release them',
+      'Create purchase orders and post goods receipts',
+      'Post goods receipts and process vendor invoices',
+      'Process vendor invoices and run payments' ] },
+    { code: 'O2C', rules: [
+      'Maintain customer master and create sales orders',
+      'Maintain customer master and post incoming payments',
+      'Create sales orders and release credit blocks',
+      'Maintain pricing conditions and create sales orders',
+      'Create sales orders and create billing documents',
+      'Create deliveries and create billing documents',
+      'Create billing documents and post incoming payments',
+      'Post incoming payments and issue credit memos' ] },
+    { code: 'R2R', rules: [
+      'Post journal entries and open or close posting periods',
+      'Maintain GL accounts and post journal entries',
+      'Park journal entries and post them',
+      'Maintain exchange rates and post journal entries',
+      'Maintain cost centres and post journal entries',
+      'Maintain asset master and post asset transactions',
+      'Maintain bank master and process bank reconciliation' ] },
+    { code: 'H2R', rules: [
+      'Hire employees and run payroll',
+      'Maintain employee master and run payroll',
+      'Maintain employee bank details and run payroll',
+      'Maintain time data and approve it' ] },
+    { code: 'INV', rules: [
+      'Post goods movements and perform physical inventory counts',
+      'Maintain material master and post inventory adjustments',
+      'Post goods receipts and perform physical inventory counts' ] },
+    { code: 'SEC', rules: [
+      'Maintain users and maintain roles',
+      'Maintain roles and assign roles to users',
+      'Develop programs and transport them to production',
+      'Maintain users and change security audit log settings',
+      'Open the client for changes and make configuration changes',
+      'Maintain firefighter IDs and use firefighter access' ] }
+  ],
+
+  /* Hidden audit log (Easter egg). */
+  auditLog: [
+    '[AUDIT] user=GK  action=TYPE        result=110 WPM (peak)   status=PASSED',
+    '[AUDIT] user=GK  action=LUNCH       item=aloo fry+dal+rice  status=APPROVED',
+    '[AUDIT] user=GK  action=ORGANISE    scope=everything        status=NO SOD CONFLICT',
+    '[AUDIT] user=GK  action=PLAY_PIANO  level=beginner          status=IN PROGRESS'
+  ],
+
+  /* Ask GK: the local knowledge base. Each intent has trigger words (`keys`) and an answer (`a`).
+     `go` adds a button that jumps to a section. Guards are checked first and always win. */
+  chatbot: {
+    greeting: 'Secure channel open. I can answer questions about GK’s experience, skills, projects, roadmap and interests.',
+    chips: ['What’s your Access Control experience?', 'What are you learning next?', 'Any Easter eggs?', 'Tell me about Process Control', 'How do I contact GK?'],
+    fallback: { a: 'That one is outside my access scope. I only hold information about GK’s skills, experience, projects, roadmap and interests. For anything else, the contact section is the best route.', go: 'contact' },
+    guards: [
+      { keys: ['salary', 'ctc', 'compensation', 'package', 'pay', 'paid', 'earn', 'notice period', 'notice', 'availability', 'available to join', 'joining date', 'lpa', 'stipend'],
+        a: 'That is restricted information. I don’t discuss compensation, notice periods or availability. Please reach GK directly through the contact section.', go: 'contact' },
+      { keys: ['company', 'companies', 'employer', 'client', 'clients', 'customer', 'which firm', 'organisation', 'organization', 'work for', 'works for', 'working for', 'where does he work', 'where do you work'],
+        a: 'Employer and client names are redacted on this site. I can tell you about the work itself: Access Control implementations, a support engagement with a full role redesign, and Process Control automation.', go: 'work' },
+      { keys: ['hire', 'hiring', 'job', 'opening', 'opportunity', 'opportunities', 'recruit', 'vacancy', 'open to work', 'looking for a role', 'freelance', 'contract role', 'position'],
+        a: 'For opportunities, please use the contact form or LinkedIn and GK will take it from there.', go: 'contact' }
+    ],
+    intents: [
+      { keys: ['hi', 'hello', 'hey', 'namaste', 'good morning', 'good evening'],
+        a: 'Hello. Access granted. Ask me about GK’s SAP GRC experience, projects, what he is learning next, or his life off the clock.' },
+      { keys: ['who', 'about', 'introduce', 'introduction', 'background', 'story', 'yourself', 'gk', 'khetrabasi'],
+        a: 'GK is Khetrabasi Reddy, a Compliance Analyst in Bangalore specialising in SAP GRC. He graduated with a B.Tech in Computer Science in 2024 and moved into GRC, drawn to the point where technology meets risk and governance. His belief: good compliance builds trust, not paperwork.', go: 'about' },
+      { keys: ['access control', 'ara', 'arm', 'eam', 'brm', 'grc ac', 'ruleset', 'sod', 'segregation', 'firefighter', 'emergency access'],
+        a: 'Access Control is GK’s core strength. He has delivered two end-to-end SAP GRC Access Control implementations, including the SoD ruleset design for SAP S/4HANA, and worked a support engagement covering firefighter troubleshooting, ruleset tuning and a full role redesign. He works across ARM, ARA, EAM and BRM.', go: 'work' },
+      { keys: ['process control', 'ccm', 'automated control', 'automation', 'manual control', 'vendor master', 'mdg', 'continuous control', 'mcp', 'mtoe', 'self assessment', 'self-assessment', 'control design', 'test of effectiveness'],
+        a: 'On a large SAP S/4HANA programme, GK converts manual controls into automated CCM controls in SAP Process Control, around 30 so far. One example is monitoring vendor master changes that bypass MDG. He also supports Process Control across MCP, MTOE, self-assessments and control design assessments, and has contributed to a Process Control implementation.', go: 'work' },
+      { keys: ['iag', 'identity access governance', 'cloud identity', 'cbr', 'candidate business', 'pam', 'privileged access', 'user campaign', 'campaign', 'access analysis'],
+        a: 'GK has hands-on experience with SAP IAG (Identity Access Governance), covering Candidate Business Roles (CBR), Access Analysis, Privileged Access Management (PAM) and User Campaigns. He has contributed to an SAP IAG implementation.', go: 'skills' },
+      { keys: ['btp', 'ias', 'ips', 'identity authentication', 'identity provisioning', 'business technology platform', 'cloud connector', 'cloud connect'],
+        a: 'GK has hands-on experience administering SAP BTP, including IAS (Identity Authentication), IPS (Identity Provisioning) and Cloud Connector.', go: 'skills' },
+      { keys: ['security', 'authorization', 'authorisation', 'pfcg', 'su01', 'su53', 'sm20', 'role design', 'role redesign', 'roles'],
+        a: 'On the security and authorizations side, GK works with SU01, PFCG, SU53 and SM20. He redesigned the entire role structure for an Access Control support client.', go: 'skills' },
+      { keys: ['fue', 'licence', 'license', 'licensing', '447', '83'],
+        a: 'GK optimised FUE licensing, bringing consumption down from 447% to 83% of the contracted entitlement.', go: 'achievements' },
+      { keys: ['skill', 'skills', 'expertise', 'tools', 'tech stack', 'modules', 'good at', 'speciality', 'specialty', 'strength'],
+        a: 'Core strength: SAP GRC Access Control (ARM, ARA, EAM, BRM). Hands-on: Process Control, SAP IAG (CBR, Access Analysis, PAM, User Campaign), BTP administration with IAS, IPS and Cloud Connector, and security and authorizations (SU01, PFCG, SU53, SM20).', go: 'skills' },
+      { keys: ['experience', 'how long', 'years', 'career', 'timeline', 'since when', 'history', 'worked'],
+        a: 'GK has worked in SAP GRC since August 2024, on one continuous path: SAP GRC Consultant on Access Control, Compliance Analyst on SAP S/4HANA Process Control, and now Team Lead for a team of four.', go: 'experience' },
+      { keys: ['project', 'projects', 'work', 'portfolio', 'implementation', 'implementations', 'case', 'delivered', 'support'],
+        a: 'Five case files are on record: two end-to-end Access Control implementations (one with the SoD ruleset design for SAP S/4HANA), one Access Control support engagement with a full role redesign, Process Control work converting around 30 manual controls to automated CCM controls, and a Process Control support engagement.', go: 'work' },
+      { keys: ['team', 'lead', 'leader', 'leadership', 'manage', 'mentor', 'trainee', 'trainees'],
+        a: 'GK leads a team of four across Access Control, Process Control and IAG. He focuses on clarity, accountability and steady growth, and explains the reasoning behind every control.', go: 'experience' },
+      { keys: ['learning', 'learn', 'next', 'roadmap', 'risk management', 'audit management', 'future skills', 'upskilling', 'unlocking'],
+        a: 'Next on the roadmap are SAP GRC Risk Management and Audit Management. Status: access requested. These are learning goals, not current skills.', go: 'roadmap' },
+      { keys: ['goal', 'goals', 'ambition', 'future', 'five years', '5 years', 'aspiration', 'architect', 'long term'],
+        a: 'Over the next two years GK is deepening his expertise in Risk Management and Audit Management to cover the full GRC spectrum. Longer term he wants to grow into a GRC architect or consulting lead, working closer to the business and shaping compliance strategy.', go: 'about' },
+      { keys: ['certification', 'certifications', 'certified', 'certificate'],
+        a: 'GK holds no SAP certifications at present. His skills come from live project work, and he keeps learning continuously.', go: 'education' },
+      { keys: ['education', 'degree', 'college', 'university', 'btech', 'b.tech', 'b tech', 'study', 'studied', 'graduate', 'graduated', 'qualification'],
+        a: 'GK holds a B.Tech in Computer Science, completed in 2024. In his words, a computer science graduate who chose compliance over code.', go: 'education' },
+      { keys: ['style', 'approach', 'how does he work', 'how do you work', 'working style', 'values', 'principles', 'philosophy'],
+        a: 'Structured and detail-focused. GK sets high standards, aims to get things right the first time, and explains the reasoning behind every control so everyone understands why it matters.', go: 'about' },
+      { keys: ['hobby', 'hobbies', 'interests', 'free time', 'fun', 'off the clock', 'outside work', 'personal'],
+        a: 'Off the clock, GK is learning piano by ear, types at about 80 WPM (personal best 110), watches realistic sci-fi and big Telugu action films, and reads fantasy, time-travel and sci-fi novels and comics.', go: 'offclock' },
+      { keys: ['piano', 'keyboard', 'music', 'instrument'],
+        a: 'Piano is a childhood dream GK has just started. He recently picked up a keyboard and is learning by ear, purely for fun. Status: beginner, in progress.', go: 'offclock' },
+      { keys: ['typing', 'wpm', 'words per minute', 'type'],
+        a: 'GK types at about 80 words per minute on average, with a personal best of 110. There is a typing challenge on this site if you want to try to beat him.', go: 'offclock' },
+      { keys: ['movie', 'movies', 'film', 'films', 'interstellar', 'inception', 'baahubali', 'rrr', 'salaar', 'telugu', 'cinema'],
+        a: 'GK is drawn to realistic sci-fi like Interstellar and Inception. As a proud Telugu movie fan, he never misses big action films like Baahubali, RRR and Salaar.', go: 'offclock' },
+      { keys: ['book', 'books', 'novel', 'novels', 'comic', 'comics', 'read', 'reading', 'fantasy', 'sci-fi', 'scifi', 'time travel'],
+        a: 'GK is an avid reader of fantasy, time-travel and sci-fi novels and comics.', go: 'offclock' },
+      { keys: ['food', 'eat', 'favourite food', 'favorite food', 'comfort food', 'lunch', 'dinner'],
+        a: 'Comfort food on record: potato fry with dal and rice. Status: approved.' },
+      { keys: ['fun fact', 'fact', 'quirk', 'habit', 'organised', 'organized'],
+        a: 'A fun fact from the log: everything has its place, whether it is GK’s desk or his role design.' },
+      { keys: ['contact', 'email', 'mail', 'reach', 'linkedin', 'connect', 'message', 'get in touch', 'phone', 'call'],
+        a: 'You can reach GK at reddykhetrabasi@gmail.com or on LinkedIn at linkedin.com/in/khetrabasi-reddy. The contact form on this page opens your email app.', go: 'contact' },
+      { keys: ['where', 'location', 'based', 'city', 'bangalore', 'bengaluru', 'india'],
+        a: 'GK is based in Bangalore, India.' },
+      { keys: ['secret', 'secrets', 'easter', 'easter egg', 'easter eggs', 'hidden', 'cheat', 'konami', 'surprise'],
+        a: 'Three hidden features are on record:\n\n1. Type SOD anywhere on the page (outside a text box) to run a full segregation of duties scan.\n\n2. Enter the Konami code on your keyboard: Up, Up, Down, Down, Left, Right, Left, Right, B, A. It unlocks Firefighter mode for 60 seconds.\n\n3. Click GK’s profile photo five times quickly to open the hidden audit log.\n\nOn a phone, only the photo one works, since the other two need a keyboard.', go: 'home' },
+      { keys: ['thanks', 'thank you', 'bye', 'goodbye', 'cheers'],
+        a: 'You are welcome. Session logged with no conflicts found.' }
+    ]
+  }
+};
+</script>
+
+<style>
+/* ============================== 1. THEME TOKENS ==============================
+   Change colours here. Light is the base, dark overrides it. */
+:root {
+  --bg: #F6F3EC; --surface: #FFFFFF; --surface-2: #EDE8DC; --glass: rgba(255,255,255,.78);
+  --text: #14192B; --muted: #565C6E; --line: rgba(20,25,43,.16);
+  --gold: #8A6414; --gold-soft: rgba(138,100,20,.12); --on-gold: #FFFFFF;
+  --ok: #17754F; --warn: #9A5708; --ink: #14192B;
+  --display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+  --spring: cubic-bezier(.34,1.56,.64,1);
+  --ease: cubic-bezier(.2,.7,.2,1);
+  --bar-h: 64px; --ff-h: 0px;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0A0F1E; --surface: #121A30; --surface-2: #18223D; --glass: rgba(18,26,48,.78);
+    --text: #E9E6DC; --muted: #9BA3B8; --line: rgba(233,230,220,.15);
+    --gold: #D4A94F; --gold-soft: rgba(212,169,79,.13); --on-gold: #0A0F1E;
+    --ok: #5FD3A0; --warn: #E8A33D; --ink: #E9E6DC;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0A0F1E; --surface: #121A30; --surface-2: #18223D; --glass: rgba(18,26,48,.78);
+  --text: #E9E6DC; --muted: #9BA3B8; --line: rgba(233,230,220,.15);
+  --gold: #D4A94F; --gold-soft: rgba(212,169,79,.13); --on-gold: #0A0F1E;
+  --ok: #5FD3A0; --warn: #E8A33D; --ink: #E9E6DC;
+  color-scheme: dark;
+}
+/* Hidden "Firefighter mode" palette (Easter egg). Must stay after the themes above. */
+:root[data-mode="firefighter"] {
+  --bg: #0B0505; --surface: #1A0A0A; --surface-2: #260F0F; --glass: rgba(26,10,10,.8);
+  --text: #F7EAE8; --muted: #C7A29E; --line: rgba(255,90,80,.24);
+  --gold: #FF4D42; --gold-soft: rgba(255,59,48,.16); --on-gold: #0B0505;
+  --ok: #FFB199; --warn: #FFB020; --ink: #F7EAE8; --ff-h: 36px;
+  color-scheme: dark;
+}
+/* A true spring curve where the browser supports linear() easing. */
+@supports (transition-timing-function: linear(0, 1)) {
+  :root { --spring: linear(0, 0.009, 0.035 2.1%, 0.141 4.4%, 0.723 12.9%, 0.938 16.7%, 1.017, 1.077, 1.121, 1.149 24.3%, 1.159, 1.163, 1.161, 1.154 29.9%, 1.129 32.8%, 1.051 39.6%, 1.017 43.1%, 0.991, 0.977 51%, 0.974 53.8%, 0.975 57.1%, 0.997 69.8%, 1.003 76.9%, 1.004 83.8%, 1); }
+}
+
+/* ============================== 2. BASE ============================== */
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; overflow-x: clip; }
+html.locked { overflow: hidden; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 400 1.02rem/1.65 var(--body); overflow-x: clip; transition: background .5s, color .5s; }
+h1, h2, h3 { font-family: var(--display); font-weight: 600; line-height: 1.08; margin: 0; letter-spacing: -.02em; }
+h2 { font-size: clamp(2.2rem, 5.4vw, 4rem); }
+h3 { font-size: 1.35rem; letter-spacing: -.01em; }
+p { margin: 0; }
+a { color: inherit; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+img { max-width: 100%; display: block; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 4px; }
+::selection { background: var(--gold); color: var(--on-gold); }
+.mono { font-family: var(--mono); font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; }
+.wrap { width: min(1120px, 100% - 2.5rem); margin-inline: auto; }
+.skip { position: fixed; left: 1rem; top: -4rem; z-index: 300; background: var(--gold); color: var(--on-gold); padding: .6rem 1rem; border-radius: 8px; transition: top .2s; }
+.skip:focus { top: 1rem; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+#graph { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; opacity: .5; pointer-events: none; transition: opacity .6s; }
+.scrolled-page #graph { opacity: .26; }
+.map-open #graph { opacity: 1; }
+main, footer { position: relative; z-index: 1; transition: opacity .45s, visibility .45s; }
+section { padding-block: clamp(5rem, 13vh, 9rem); scroll-margin-top: 64px; }
+.eyebrow { color: var(--gold); margin-bottom: 1rem; display: flex; align-items: center; gap: .7rem; }
+.eyebrow::before { content: ''; width: 28px; height: 1px; background: var(--gold); }
+.lead { color: var(--muted); max-width: 46rem; margin-top: 1.2rem; font-size: 1.08rem; }
+.sec-head { margin-bottom: clamp(2.2rem, 6vh, 4rem); }
+
+/* Scroll reveals (IntersectionObserver adds .in) */
+.reveal { opacity: 0; transform: translateY(30px); transition: opacity .8s var(--ease), transform .9s var(--spring); transition-delay: calc(var(--d, 0) * 90ms); }
+.reveal.in { opacity: 1; transform: none; }
+
+/* Buttons */
+.btn { display: inline-flex; align-items: center; gap: .6rem; font-family: var(--mono); font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; padding: .95rem 1.4rem; border-radius: 999px; border: 1px solid var(--gold); color: var(--gold); text-decoration: none; background: transparent; transition: transform .6s var(--spring), background .25s, color .25s, box-shadow .25s; }
+.btn:hover, .btn:focus-visible { background: var(--gold-soft); box-shadow: 0 0 0 4px var(--gold-soft); }
+.btn.solid { background: var(--gold); color: var(--on-gold); }
+.btn.solid:hover, .btn.solid:focus-visible { background: var(--gold); box-shadow: 0 8px 30px -8px var(--gold); }
+.btn.ghost { border-color: var(--line); color: var(--text); }
+.btn.sm { padding: .55rem .95rem; font-size: .72rem; }
+
+/* ============================== 3. BOOT SCREEN ============================== */
+#boot { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; }
+.no-boot #boot { display: none; }
+.shutter { position: absolute; left: 0; right: 0; height: 50.5%; background: #070B16; transition: transform 1s cubic-bezier(.76,0,.24,1); }
+.shutter.top { top: 0; border-bottom: 1px solid rgba(212,169,79,.5); }
+.shutter.bot { bottom: 0; border-top: 1px solid rgba(212,169,79,.5); }
+#boot.open .shutter.top { transform: translateY(-101%); }
+#boot.open .shutter.bot { transform: translateY(101%); }
+.boot-in { position: relative; z-index: 1; width: min(640px, 100% - 2.5rem); color: #E9E6DC; font-family: var(--mono); font-size: .82rem; transition: opacity .35s, transform .5s; }
+#boot.open .boot-in { opacity: 0; transform: scale(1.06); }
+.boot-line { color: #9BA3B8; min-height: 1.5em; letter-spacing: .06em; }
+.boot-name { font-family: var(--display); font-size: clamp(2rem, 8.5vw, 4.4rem); font-weight: 600; letter-spacing: -.01em; margin: 1.1rem 0; color: #E9E6DC; min-height: 1.15em; line-height: 1.1; overflow-wrap: anywhere; }
+.boot-bar { height: 2px; background: rgba(233,230,220,.15); margin: 1.2rem 0 .8rem; overflow: hidden; }
+.boot-bar i { display: block; height: 100%; width: 100%; background: #D4A94F; transform: scaleX(0); transform-origin: left; }
+.boot-result { color: #5FD3A0; min-height: 1.5em; letter-spacing: .1em; text-transform: uppercase; }
+.boot-skip { position: absolute; right: 1.25rem; bottom: 1.25rem; z-index: 2; color: #9BA3B8; font-family: var(--mono); font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; padding: .6rem .9rem; border: 1px solid rgba(233,230,220,.2); border-radius: 999px; }
+#boot.open .boot-skip { opacity: 0; }
+
+/* ============================== 4. TOP BAR ============================== */
+#bar { position: fixed; top: var(--ff-h); left: 0; right: 0; z-index: 60; height: var(--bar-h); display: flex; align-items: center; gap: 1rem; padding: 0 clamp(1rem, 3vw, 2rem); transition: height .5s var(--spring), background .3s, border-color .3s, top .3s; border-bottom: 1px solid transparent; }
+#bar.scrolled, .map-open #bar { --bar-h: 50px; background: var(--glass); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border-bottom-color: var(--line); }
+.brand { font-family: var(--display); font-weight: 700; font-size: 1.5rem; text-decoration: none; color: var(--gold); letter-spacing: -.02em; transition: font-size .4s var(--spring); }
+#bar.scrolled .brand { font-size: 1.2rem; }
+.here { color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.here b { color: var(--text); font-weight: 500; }
+.bar-actions { margin-left: auto; display: flex; align-items: center; gap: .5rem; }
+.icon-btn { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 50%; border: 1px solid var(--line); color: var(--text); transition: transform .6s var(--spring), border-color .2s, color .2s; }
+.icon-btn:hover { border-color: var(--gold); color: var(--gold); }
+.icon-btn svg { width: 18px; height: 18px; }
+#mapBtn { width: auto; padding: 0 1rem; border-radius: 999px; gap: .5rem; display: inline-flex; color: var(--gold); border-color: var(--gold); }
+#progress { position: absolute; left: 0; bottom: -1px; height: 2px; width: 100%; background: var(--gold); transform: scaleX(0); transform-origin: left; }
+@media (max-width: 520px) { #mapBtn span { display: none; } #mapBtn { width: 40px; padding: 0; justify-content: center; } .here { display: none; } }
+
+/* Firefighter banner (Easter egg) */
+#ffBanner { position: fixed; top: 0; left: 0; right: 0; height: 36px; z-index: 61; background: #FF3B30; color: #1A0000; display: flex; align-items: center; justify-content: center; gap: 1rem; font-family: var(--mono); font-size: .74rem; letter-spacing: .06em; text-transform: uppercase; font-weight: 500; padding: 0 .8rem; text-align: center; }
+#ffBanner button { text-decoration: underline; text-transform: uppercase; font-size: .7rem; white-space: nowrap; }
+#ffBanner button:focus-visible { outline-color: #1A0000; }
+
+/* ============================== 5. ROLE MAP (navigation) ============================== */
+#mapLayer { position: fixed; inset: 0; z-index: 40; }
+.map-open #graph { opacity: 1; }
+.map-open main, .map-open footer, .map-open #chatFab { opacity: 0; visibility: hidden; pointer-events: none; }
+.map-hint { position: absolute; left: 0; right: 0; bottom: 1.5rem; text-align: center; color: var(--muted); padding: 0 1rem; }
+.map-node { position: absolute; left: 0; top: 0; width: 48px; height: 48px; margin: -24px 0 0 -24px; border-radius: 50%; will-change: transform; }
+.map-node span { position: absolute; top: 44px; left: 50%; transform: translateX(-50%); white-space: nowrap; color: var(--text); background: var(--glass); padding: .15rem .55rem; border-radius: 999px; border: 1px solid var(--line); transition: color .2s, border-color .2s, background .2s; }
+.map-node:hover span, .map-node:focus-visible span { color: var(--on-gold); background: var(--gold); border-color: var(--gold); }
+.map-node.core span { color: var(--gold); border-color: var(--gold); }
+.map-node.locked span { border-style: dashed; color: var(--warn); }
+.map-node.core:hover span, .map-node.core:focus-visible span, .map-node.locked:hover span, .map-node.locked:focus-visible span { color: var(--on-gold); }
+
+/* ============================== 6. HERO ============================== */
+.hero { min-height: 100svh; display: grid; place-items: center; text-align: center; padding-top: calc(var(--bar-h) + 2rem); padding-bottom: 4rem; }
+.hero [data-in] { opacity: 0; transform: translateY(26px); }
+.ready .hero [data-in] { opacity: 1; transform: none; transition: opacity .9s var(--ease) calc(var(--i) * 110ms), transform 1.1s var(--spring) calc(var(--i) * 110ms); }
+.hero .eyebrow { justify-content: center; }
+.hero .eyebrow::after { content: ''; width: 28px; height: 1px; background: var(--gold); }
+.status-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--ok); box-shadow: 0 0 0 0 var(--ok); animation: pulse 2s infinite; }
+.hero-name { font-size: clamp(3rem, 12.5vw, 10.5rem); font-weight: 600; line-height: .92; letter-spacing: -.045em; font-variation-settings: 'opsz' 144; }
+.hn-line { display: block; }
+.hn-row { display: flex; align-items: center; justify-content: center; gap: .26em; margin-top: .2em; }   /* the top margin keeps the photo's text ring clear of the first name */
+.hn-row .hn-line { font-style: italic; color: var(--gold); font-weight: 400; padding-right: .06em; }
+/* The profile seal: photo, gold ring and a rotating ring of text */
+.seal { --s: .98em; position: relative; width: var(--s); height: var(--s); flex: none; border-radius: 50%; perspective: 600px; }
+.ready .hero .seal[data-in] { transform: none; }
+.hero .seal[data-in] { transform: scale(.5); }
+.seal-photo { position: absolute; inset: 0; border-radius: 50%; overflow: hidden; background: var(--surface-2); box-shadow: 0 0 0 4px var(--bg), 0 0 0 6px var(--gold), 0 20px 50px -18px var(--gold); transition: transform .5s var(--spring); display: grid; place-items: center; }
+.seal-photo img { position: absolute; max-width: none; width: 100%; left: 0; top: 0; }
+.seal-photo b { font-family: var(--display); font-size: .32em; color: var(--gold); letter-spacing: 0; }
+.seal-ring { position: absolute; inset: -21%; width: 142%; height: 142%; animation: spin 44s linear infinite; pointer-events: none; }
+.seal-ring text { font-family: var(--mono); font-size: 8.6px; fill: var(--muted); letter-spacing: 0; }
+.hero-title { font-family: var(--mono); font-size: clamp(.8rem, 1.6vw, 1rem); letter-spacing: .14em; text-transform: uppercase; margin-top: 2.2rem; }
+.hero-typed { margin-top: .9rem; font-family: var(--display); font-style: italic; font-size: clamp(1.25rem, 3vw, 1.9rem); min-height: 1.6em; color: var(--text); }
+.hero-typed .pre { font-family: var(--mono); font-style: normal; font-size: .78rem; color: var(--muted); letter-spacing: .08em; text-transform: uppercase; display: block; margin-bottom: .3rem; }
+.caret { display: inline-block; width: 2px; height: 1em; background: var(--gold); vertical-align: -.12em; margin-left: 3px; animation: blink 1s steps(1) infinite; }
+.hero-tag { color: var(--muted); max-width: 38rem; margin: 1.1rem auto 0; }
+.hero-cta { display: flex; flex-wrap: wrap; gap: .8rem; justify-content: center; margin-top: 2.2rem; }
+@media (max-width: 640px) {
+  .hero-name { font-size: 15vw; }
+  .hn-row { flex-direction: column; gap: .12em; margin-top: .28em; }
+  .seal { --s: min(44vw, 180px); margin: .5em 0 .62em; }
+}
+
+/* ============================== 7. ABOUT (pinned, morphing panels) ============================== */
+#about { padding-block: 0; }
+.pin-wrap { height: 330vh; }
+.pin { position: sticky; top: 0; height: 100vh; height: 100svh; display: grid; align-items: center; overflow: hidden; }
+.about-ghost { position: absolute; right: -2vw; bottom: -8vh; font-family: var(--display); font-size: 52vh; line-height: 1; font-weight: 700; color: transparent; -webkit-text-stroke: 1px var(--line); pointer-events: none; user-select: none; transition: transform 1s var(--spring); }
+.about-grid { position: relative; display: grid; grid-template-columns: minmax(220px, 1fr) 1.6fr; gap: clamp(2rem, 6vw, 6rem); align-items: center; }
+.about-steps { margin-top: 2.2rem; display: grid; gap: .2rem; border-left: 1px solid var(--line); }
+.about-steps button { display: flex; gap: .9rem; align-items: baseline; padding: .55rem 0 .55rem 1.1rem; margin-left: -1px; border-left: 2px solid transparent; color: var(--muted); text-align: left; transition: color .3s, border-color .3s, padding .5s var(--spring); }
+.about-steps button.on { color: var(--text); border-left-color: var(--gold); padding-left: 1.6rem; }
+.about-steps button.on i { color: var(--gold); }
+.about-steps i { font-style: normal; }
+.about-panels { display: grid; }
+.about-panel { grid-area: 1 / 1; opacity: 0; transform: translateY(40px) scale(.97); filter: blur(8px); transition: opacity .6s var(--ease), transform .9s var(--spring), filter .6s; pointer-events: none; }
+.about-panel.on { opacity: 1; transform: none; filter: none; pointer-events: auto; }
+.about-panel .mono { color: var(--gold); }
+.about-panel h3 { font-size: clamp(1.8rem, 3.6vw, 2.8rem); margin: .6rem 0 1.2rem; font-style: italic; font-weight: 400; }
+.about-panel p:last-child { font-size: clamp(1.02rem, 1.5vw, 1.2rem); line-height: 1.75; }
+@media (max-width: 860px), (max-height: 620px), (prefers-reduced-motion: reduce) {
+  #about { padding-block: clamp(5rem, 13vh, 9rem); }
+  .pin-wrap { height: auto; }
+  .pin { position: static; height: auto; overflow: visible; }
+  .about-grid { grid-template-columns: 1fr; }
+  .about-steps, .about-ghost { display: none; }
+  .about-panels { gap: 3rem; margin-top: 1rem; }
+  .about-panel { grid-area: auto; opacity: 1; transform: none; filter: none; pointer-events: auto; }
+}
+
+/* ============================== 8. SKILLS (control dashboard) ============================== */
+.console { border: 1px solid var(--line); border-radius: 22px; background: var(--glass); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); overflow: hidden; }
+.console-top { display: flex; flex-wrap: wrap; gap: .6rem 1.4rem; align-items: center; padding: .9rem 1.3rem; border-bottom: 1px solid var(--line); color: var(--muted); }
+.console-top .ok { color: var(--ok); margin-left: auto; display: flex; align-items: center; gap: .5rem; }
+.dash { display: grid; grid-template-columns: repeat(6, 1fr); }
+.ctrl { grid-column: span 2; padding: 1.5rem 1.4rem 1.4rem; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); position: relative; display: flex; flex-direction: column; gap: 1rem; transition: background .3s, transform .6s var(--spring), box-shadow .3s; }
+.ctrl:first-child { grid-column: span 4; }
+.ctrl:hover { background: var(--gold-soft); transform: translateY(-4px); box-shadow: 0 18px 40px -24px var(--gold); z-index: 1; }
+.ctrl-top { display: flex; align-items: center; gap: .6rem; color: var(--muted); }
+.ctrl-top .state { margin-left: auto; color: var(--ok); }
+.led { width: 9px; height: 9px; border-radius: 50%; background: var(--ok); animation: pulse 2.4s infinite; flex: none; }
+.ctrl:hover .led, .ctrl.testing .led { animation-duration: .6s; }
+.ctrl-main { display: flex; gap: 1.1rem; align-items: center; }
+.gauge { width: 104px; flex: none; }
+.gauge .seg { fill: none; stroke: var(--line); stroke-width: 7; stroke-linecap: round; transition: stroke .4s; }
+.gauge .seg.lit { stroke: var(--gold); }
+.gauge .needle { stroke: var(--text); stroke-width: 2.4; stroke-linecap: round; transform-origin: 50px 50px; transform: rotate(-80deg); transition: transform 1.2s var(--spring); }
+.gauge circle { fill: var(--text); }
+.ctrl-main p { color: var(--muted); font-size: .93rem; margin-top: .3rem; }
+.level { color: var(--gold); margin-top: .4rem; display: block; }
+.toggles { display: flex; flex-wrap: wrap; gap: .5rem; }
+.tog { display: inline-flex; align-items: center; gap: .5rem; padding: .32rem .7rem .32rem .36rem; border: 1px solid var(--line); border-radius: 999px; font-size: .86rem; transition: border-color .2s, transform .5s var(--spring), background .2s; }
+.tog:hover { border-color: var(--gold); transform: scale(1.05); }
+.tog-track { width: 28px; height: 16px; border-radius: 99px; background: var(--line); position: relative; transition: background .25s; flex: none; }
+.tog-track::after { content: ''; position: absolute; top: 2px; left: 2px; width: 12px; height: 12px; border-radius: 50%; background: var(--surface); transition: transform .5s var(--spring); }
+.tog[aria-checked="true"] .tog-track { background: var(--ok); }
+.tog[aria-checked="true"] .tog-track::after { transform: translateX(12px); }
+.tog.ping { border-color: var(--gold); background: var(--gold-soft); }
+.readout { color: var(--muted); min-height: 2.6em; text-transform: none; letter-spacing: .02em; border-top: 1px dashed var(--line); padding-top: .8rem; margin-top: auto; }
+.readout.ok { color: var(--ok); }
+.readout.bad { color: var(--warn); }
+/* a control that failed its test (a switch was off): amber until it is remediated and retested */
+.ctrl.failed .state, .console-top .ok.warn { color: var(--warn); }
+.ctrl.failed .led, .console-top .ok.warn .led { background: var(--warn); color: var(--warn); }
+.ctrl.failed { background: repeating-linear-gradient(-45deg, transparent 0 14px, var(--gold-soft) 14px 15px); }
+.tog.fail { border-color: var(--warn); border-style: dashed; }
+.ctrl .btn { align-self: flex-start; }
+/* Roadmap: locked modules */
+.roadmap-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .6rem 1.2rem; padding: 1.3rem 1.3rem 1.1rem; border-bottom: 1px solid var(--line); scroll-margin-top: 80px; }
+.roadmap-head h3 { font-style: italic; font-weight: 400; font-size: 1.6rem; }
+.roadmap-head p { color: var(--muted); font-size: .93rem; }
+.ctrl.locked { grid-column: span 3; border-bottom: 0; background: repeating-linear-gradient(-45deg, transparent 0 14px, var(--gold-soft) 14px 15px); }
+.ctrl.locked:first-child { grid-column: span 3; }
+.ctrl.locked .led { background: var(--warn); }
+.ctrl.locked .state, .ctrl.locked .level { color: var(--warn); }
+.ctrl.locked .lock { width: 54px; height: 54px; flex: none; border: 1px dashed var(--warn); border-radius: 50%; display: grid; place-items: center; color: var(--warn); }
+.ctrl.locked .lock svg { width: 22px; height: 22px; }
+@media (max-width: 900px) { .dash { grid-template-columns: 1fr 1fr; } .ctrl, .ctrl:first-child, .ctrl.locked, .ctrl.locked:first-child { grid-column: span 1; } .ctrl:first-child { grid-column: span 2; } .ctrl.locked:first-child { grid-column: span 1; } }
+@media (max-width: 620px) { .dash { grid-template-columns: 1fr; } .ctrl, .ctrl:first-child, .ctrl.locked, .ctrl.locked:first-child { grid-column: span 1; border-right: 0; } .ctrl.locked { border-bottom: 1px solid var(--line); } }
+
+/* ============================== 9. EXPERIENCE (the access path) ============================== */
+.path { position: relative; --colw: 84px; }
+.path svg { position: absolute; left: 0; top: 0; width: var(--colw); height: 100%; overflow: visible; }
+.path .p-base { fill: none; stroke: var(--line); stroke-width: 2; stroke-dasharray: 3 7; stroke-linecap: round; }
+.path .p-glow { fill: none; stroke: var(--gold); stroke-width: 3; stroke-linecap: round; filter: drop-shadow(0 0 6px var(--gold)); }
+.path .p-dot { fill: var(--gold); filter: drop-shadow(0 0 10px var(--gold)); }
+.ms { position: relative; padding: 0 0 clamp(3rem, 9vh, 6rem) calc(var(--colw) + 1rem); }
+.ms:last-child { padding-bottom: 3rem; }
+.ms-dot { position: absolute; left: calc(var(--colw) / 2 - 7px); top: 21px; width: 14px; height: 14px; border-radius: 50%; background: var(--bg); border: 2px solid var(--muted); transition: border-color .4s, background .4s, box-shadow .4s, transform .6s var(--spring); }
+.ms-card { position: relative; max-width: 44rem; padding: 1.5rem 1.6rem; border: 1px solid var(--line); border-radius: 18px; background: var(--glass); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); opacity: .45; transform: translateX(18px); transition: opacity .6s, transform .9s var(--spring), border-color .4s; }
+.ms-card .mono { color: var(--muted); }
+.ms-card h3 { font-size: clamp(1.4rem, 2.6vw, 1.9rem); margin: .4rem 0 .6rem; }
+.ms-card p:last-of-type { color: var(--muted); max-width: 34rem; }
+.ms.approved .ms-card { opacity: 1; transform: none; border-color: var(--gold); }
+.ms.approved .ms-dot { border-color: var(--gold); background: var(--gold); box-shadow: 0 0 0 6px var(--gold-soft); transform: scale(1.15); }
+.stamp { position: absolute; right: 1.1rem; top: -1rem; font-family: var(--mono); font-size: .78rem; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--ok); border: 2px solid var(--ok); border-radius: 6px; padding: .3rem .7rem; background: var(--bg); transform: rotate(-8deg) scale(1); opacity: 0; }
+.ms.approved .stamp { animation: stampIn .55s var(--ease) both; }
+.ms.pending .ms-card { opacity: .85; transform: none; border-style: dashed; }
+.ms.pending .ms-dot { border-style: dashed; border-color: var(--warn); }
+.ms.pending .stamp { opacity: 1; color: var(--warn); border: 2px dashed var(--warn); }
+.path-meta { display: flex; flex-wrap: wrap; gap: .5rem 1.6rem; color: var(--muted); margin-top: 1.2rem; }
+.path-meta b { color: var(--text); font-weight: 500; }
+@media (max-width: 640px) { .path { --colw: 44px; } .ms { padding-left: calc(var(--colw) + .4rem); } .stamp { right: .8rem; } }
+
+/* ============================== 10. WORK (case files) ============================== */
+.cases { display: grid; gap: 1.1rem; }
+.case { border: 1px solid var(--line); border-radius: 4px 18px 18px 18px; background: var(--glass); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); position: relative; transition: border-color .3s, transform .6s var(--spring), box-shadow .3s; }
+.case::before { content: attr(data-code); position: absolute; left: -1px; top: -1.55rem; height: 1.55rem; padding: 0 1rem; display: flex; align-items: center; font-family: var(--mono); font-size: .68rem; letter-spacing: .1em; color: var(--muted); background: var(--surface-2); border: 1px solid var(--line); border-bottom: 0; border-radius: 8px 8px 0 0; transition: color .3s, background .3s; }
+.case { margin-top: 1.55rem; }
+.case:hover, .case.open { border-color: var(--gold); box-shadow: 0 20px 44px -30px var(--gold); }
+.case:hover { transform: translateY(-3px); }
+.case.open::before, .case:hover::before { color: var(--on-gold); background: var(--gold); border-color: var(--gold); }
+.case-head { width: 100%; text-align: left; display: grid; grid-template-columns: 1fr auto; gap: .4rem 1.5rem; align-items: center; padding: 1.5rem 1.6rem; }
+.case-head .mono { color: var(--muted); grid-column: 1; }
+.case-head h3 { grid-column: 1; font-size: clamp(1.3rem, 2.6vw, 1.85rem); }
+.case-head .case-open { grid-row: 1 / span 2; grid-column: 2; color: var(--gold); display: flex; align-items: center; gap: .6rem; }
+.case-open i { width: 34px; height: 34px; border: 1px solid var(--gold); border-radius: 50%; display: grid; place-items: center; font-style: normal; font-size: 1.1rem; transition: transform .6s var(--spring); }
+.case.open .case-open i { transform: rotate(135deg); }
+.case-body { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .6s var(--ease); }
+.case.open .case-body { grid-template-rows: 1fr; }
+.case-clip { overflow: hidden; min-height: 0; position: relative; }
+.case-inner { padding: .4rem 1.6rem 1.8rem; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.6rem; position: relative; }
+.case-cover { position: absolute; inset: 0; z-index: 2; background: var(--surface-2); border-top: 1px dashed var(--line); display: grid; place-items: center; color: var(--muted); transition: transform .8s cubic-bezier(.76,0,.24,1) .25s; }
+.case.open .case-cover { transform: translateX(101%); }
+.case-client { grid-column: 1 / -1; color: var(--muted); border-top: 1px dashed var(--line); padding-top: 1rem; }
+.case-inner h4 { font-family: var(--mono); font-size: .72rem; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); margin: 0 0 .6rem; }
+.case-inner p { font-size: .98rem; line-height: 1.8; }
+.redact { background: var(--ink); color: transparent; border-radius: 2px; -webkit-box-decoration-break: clone; box-decoration-break: clone; transition: background .5s, color .5s; }
+.redact.clear { background: transparent; color: inherit; }
+.verdict { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; border-top: 1px dashed var(--line); padding-top: 1.2rem; color: var(--muted); }
+.verdict b { font-family: var(--mono); font-size: .82rem; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--ok); border: 2px solid var(--ok); border-radius: 6px; padding: .4rem .9rem; transform: rotate(-3deg); opacity: 0; }
+.case.done .verdict b { animation: stampIn2 .55s var(--ease) both; }
+@media (max-width: 800px) { .case-inner { grid-template-columns: 1fr; } .case-open span { display: none; } }
+
+/* ============================== 11. EDUCATION + ACHIEVEMENTS ============================== */
+.edu { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 5vw, 4rem); }
+.edu-item { border-top: 1px solid var(--gold); padding-top: 1.3rem; }
+.edu-item .mono { color: var(--gold); }
+.edu-item h3 { font-size: clamp(1.5rem, 3vw, 2.1rem); margin: .5rem 0 .7rem; }
+.edu-item p:last-child { color: var(--muted); }
+@media (max-width: 700px) { .edu { grid-template-columns: 1fr; } }
+
+.ledger { border-top: 1px solid var(--line); }
+.ledger li { display: grid; grid-template-columns: minmax(150px, 30%) 1fr auto; gap: 1rem 2rem; align-items: center; padding: clamp(1.2rem, 3.5vh, 2rem) 0; border-bottom: 1px solid var(--line); transition: padding .6s var(--spring), background .3s; }
+.ledger li:hover { padding-left: 1rem; background: linear-gradient(90deg, var(--gold-soft), transparent 60%); }
+.num { font-family: var(--display); font-size: clamp(3.2rem, 9vw, 6.5rem); font-weight: 600; line-height: 1; letter-spacing: -.04em; color: var(--gold); font-variant-numeric: tabular-nums; }
+.ledger p { font-size: clamp(1rem, 1.6vw, 1.2rem); max-width: 30rem; }
+.ledger .mono { color: var(--ok); }
+.highlights { margin-top: 2rem; display: grid; gap: .7rem; }
+.highlights li { display: flex; gap: .8rem; color: var(--muted); }
+.highlights li::before { content: '\2713'; color: var(--ok); font-family: var(--mono); }
+@media (max-width: 640px) { .ledger li { grid-template-columns: 1fr; gap: .3rem; } }
+
+/* ============================== 12. OFF THE CLOCK ============================== */
+.off { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 1.2rem; }
+.panel { border: 1px solid var(--line); border-radius: 20px; background: var(--glass); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); padding: 1.6rem; }
+.panel > .mono { color: var(--gold); display: flex; justify-content: space-between; gap: 1rem; }
+.panel > .mono span { color: var(--warn); }
+.panel h3 { margin: .6rem 0 .5rem; font-size: 1.6rem; }
+.panel > p { color: var(--muted); font-size: .96rem; }
+/* Piano */
+.piano { position: relative; display: flex; height: 170px; margin-top: 1.4rem; user-select: none; touch-action: manipulation; }
+.key { flex: 1; border: 1px solid #14192B; border-radius: 0 0 8px 8px; background: linear-gradient(#fff, #EDE8DC); display: flex; align-items: flex-end; justify-content: center; padding-bottom: .5rem; font-family: var(--mono); font-size: .64rem; color: #565C6E; transform-origin: top; transition: transform .4s var(--spring), background .15s; }
+.key.black { position: absolute; top: 0; width: 6.4%; height: 60%; flex: none; background: linear-gradient(#2A3147, #0A0F1E); color: #9BA3B8; z-index: 1; border-radius: 0 0 6px 6px; }
+.key.hit { transform: scaleY(.965); background: linear-gradient(#F3DFA8, #D4A94F); color: #0A0F1E; }
+.piano-hint { margin-top: .9rem; color: var(--muted); text-transform: none; letter-spacing: .02em; }
+/* Typing challenge */
+.type-text { margin-top: 1.2rem; font-family: var(--mono); font-size: .95rem; line-height: 1.9; padding: 1rem; border-radius: 12px; background: var(--surface-2); min-height: 6.5em; }
+.type-text span.ok { color: var(--ok); }
+.type-text span.bad { background: #C0392B; color: #fff; border-radius: 2px; }
+.type-text span.at { border-bottom: 2px solid var(--gold); }
+.type-input { width: 100%; margin-top: .8rem; font: inherit; font-family: var(--mono); font-size: .92rem; padding: .85rem 1rem; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--text); }
+.type-input:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
+.type-stats { display: flex; flex-wrap: wrap; gap: .5rem 1.4rem; margin-top: .9rem; color: var(--muted); align-items: center; }
+.type-stats b { color: var(--gold); font-weight: 500; }
+.type-result { margin-top: .8rem; min-height: 1.6em; color: var(--text); font-size: .96rem; }
+/* Comic shelf */
+.shelf-wrap { grid-column: 1 / -1; }
+.shelf { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 1.4rem; }
+@media (max-width: 700px) { .shelf { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.tile { position: relative; min-height: 150px; border: 3px solid var(--text); border-radius: 4px; padding: 2.4rem .9rem .9rem; display: flex; align-items: flex-end; background-color: var(--surface); background-image: radial-gradient(var(--line) 1.3px, transparent 1.6px); background-size: 9px 9px; box-shadow: 5px 5px 0 var(--gold); transform: rotate(var(--r, 0deg)); transition: transform .6s var(--spring), box-shadow .3s; }
+.tile:nth-child(odd) { --r: -1.2deg; } .tile:nth-child(3n) { --r: 1.4deg; }
+.tile:hover { transform: rotate(0) translate(-3px, -5px) scale(1.04); box-shadow: 9px 10px 0 var(--gold); z-index: 1; }
+.tile .cap { position: absolute; top: -3px; left: -3px; background: var(--gold); color: var(--on-gold); border: 3px solid var(--text); padding: .1rem .5rem; font-family: var(--mono); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; }
+.tile strong { font-family: var(--display); font-size: 1.45rem; font-style: italic; font-weight: 700; line-height: 1.05; display: block; }
+.tile small { font-family: var(--mono); font-size: .64rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+@media (max-width: 860px) { .off { grid-template-columns: minmax(0, 1fr); } }
+/* Phones: stop wide content (shelf tiles, labels) from stretching panels past the screen edge */
+.off > *, .dash > *, .contact > *, .edu > *, .case-inner > *, .shelf > * { min-width: 0; }
+.panel > .mono { flex-wrap: wrap; }
+@media (max-width: 520px) {
+  .panel { padding: 1.2rem; }
+  .piano { height: 140px; }
+  .key { font-size: .56rem; }
+  .shelf { gap: .8rem; }
+  .tile { min-height: 120px; padding: 2.1rem .65rem .7rem; box-shadow: 4px 4px 0 var(--gold); }
+  .tile strong { font-size: 1.08rem; overflow-wrap: anywhere; }
+  .tile small { font-size: .58rem; }
+}
+
+/* ============================== 13. CONTACT ============================== */
+.contact { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(1.5rem, 5vw, 4rem); align-items: start; }
+.contact-links { display: grid; gap: .3rem; margin-top: 2rem; }
+.contact-links a { display: grid; gap: .1rem; padding: 1.1rem 0; border-top: 1px solid var(--line); text-decoration: none; transition: padding .6s var(--spring), color .2s; overflow-wrap: anywhere; }
+.contact-links a:hover { padding-left: .8rem; color: var(--gold); }
+.contact-links .mono { color: var(--muted); }
+.contact-links strong { font-family: var(--display); font-weight: 400; font-size: clamp(1.15rem, 2.4vw, 1.6rem); }
+.form { display: grid; gap: 1rem; }
+.form label { display: grid; gap: .4rem; }
+.form label span { color: var(--muted); }
+.form input, .form textarea { font: inherit; padding: .85rem 1rem; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--text); width: 100%; }
+.form textarea { min-height: 130px; resize: vertical; }
+.form input:focus, .form textarea:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
+.form small { color: var(--muted); }
+.form-alt { border-top: 1px dashed var(--line); padding-top: 1rem; display: grid; gap: .7rem; }
+.form-alt p { color: var(--muted); text-transform: none; letter-spacing: .02em; }
+.form-alt div { display: flex; flex-wrap: wrap; gap: .5rem; }
+@media (max-width: 800px) { .contact { grid-template-columns: 1fr; } }
+
+/* ============================== 14. FOOTER ============================== */
+footer { border-top: 1px solid var(--line); padding: 2.5rem 0 6rem; background: var(--glass); }
+.foot { display: flex; flex-wrap: wrap; gap: 1.2rem 2rem; align-items: center; justify-content: space-between; }
+.foot nav { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; }
+.foot nav a { text-decoration: none; color: var(--muted); }
+.foot nav a:hover { color: var(--gold); }
+.foot p { color: var(--muted); font-size: .9rem; }
+.signoff { font-family: var(--display); font-style: italic; font-size: 1.2rem; color: var(--text) !important; flex-basis: 100%; }
+
+/* ============================== 15. ASK GK (terminal chatbot) ============================== */
+#chatFab { position: fixed; right: 1.1rem; bottom: 1.1rem; z-index: 70; background: var(--gold); color: var(--on-gold); padding: .85rem 1.2rem; border-radius: 999px; font-family: var(--mono); font-size: .8rem; letter-spacing: .06em; box-shadow: 0 10px 30px -10px var(--gold); transition: transform .6s var(--spring), opacity .3s, visibility .3s; }
+#chat { padding: 0; position: fixed; right: 1.1rem; bottom: 4.6rem; z-index: 70; width: min(400px, 100vw - 1.4rem); height: min(540px, 100svh - 7rem); display: flex; flex-direction: column; background: #070B16; color: #D8DDE8; border: 1px solid rgba(212,169,79,.5); border-radius: 16px; overflow: hidden; font-family: var(--mono); font-size: .8rem; box-shadow: 0 30px 80px -20px rgba(0,0,0,.7); animation: chatIn .5s var(--spring); }
+#chat header { display: flex; align-items: center; gap: .6rem; padding: .7rem .9rem; border-bottom: 1px solid rgba(233,230,220,.14); color: #D4A94F; }
+#chat header .led { background: #5FD3A0; }
+#chat header button { margin-left: auto; color: #9BA3B8; width: 30px; height: 30px; font-size: 1.2rem; border-radius: 50%; }
+#chatLog { flex: 1; overflow-y: auto; padding: .9rem; display: flex; flex-direction: column; gap: .8rem; overscroll-behavior: contain; }
+.msg { line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
+.msg.user { color: #D4A94F; }
+.msg.user::before { content: 'visitor> '; color: #9BA3B8; }
+.msg.bot::before { content: 'gk> '; color: #5FD3A0; }
+.msg button { display: inline-block; margin-top: .5rem; color: #D4A94F; border: 1px solid rgba(212,169,79,.5); border-radius: 999px; padding: .25rem .7rem; font-size: .72rem; }
+#chatChips { display: flex; flex-wrap: wrap; gap: .4rem; padding: .6rem .9rem .7rem; flex: none; border-top: 1px solid rgba(233,230,220,.1); }
+#chatLog { scrollbar-width: thin; scrollbar-color: rgba(233,230,220,.25) transparent; }
+#chatChips button { flex: none; color: #D8DDE8; border: 1px solid rgba(233,230,220,.2); border-radius: 999px; padding: .35rem .7rem; font-size: .7rem; white-space: nowrap; }
+#chatChips button:hover { border-color: #D4A94F; color: #D4A94F; }
+#chatForm { display: flex; align-items: center; gap: .5rem; padding: .7rem .9rem; border-top: 1px solid rgba(233,230,220,.14); }
+#chatForm > span { color: #5FD3A0; }
+#chatInput { flex: 1; min-width: 0; background: transparent; border: 0; color: #fff; font: inherit; padding: .4rem 0; }
+#chatInput:focus { outline: none; }
+#chatForm:focus-within { box-shadow: inset 0 2px 0 #D4A94F; }
+#chatForm button { color: #D4A94F; text-transform: uppercase; letter-spacing: .08em; padding: .3rem .4rem; }
+
+/* ============================== 16. OVERLAYS, TOAST, CURSOR ============================== */
+.overlay { position: fixed; inset: 0; z-index: 90; background: rgba(5,8,16,.975); color: #E9E6DC; display: grid; place-items: center; padding: 1.25rem; overflow: auto; animation: fade .3s; }
+.sod-box { width: min(760px, 100%); text-align: center; font-family: var(--mono); }
+/* the grid shrinks on short windows so the result line below it always stays on screen */
+.sod-grid { display: grid; grid-template-columns: repeat(9, 1fr); gap: 6px; margin: 1.2rem auto; max-width: max(300px, calc((100vh - 370px) * 2.2)); }
+.sod-grid button { aspect-ratio: 1; min-width: 0; border: 1px solid rgba(233,230,220,.18); border-radius: 6px; display: grid; place-content: center; gap: .15rem; font-family: var(--mono); font-size: .6rem; letter-spacing: .02em; color: #9BA3B8; transition: background .3s, color .3s, border-color .3s, transform .5s var(--spring); }
+.sod-grid button b { font-size: 1rem; font-weight: 400; line-height: 1; }
+.sod-grid button.ok { background: rgba(95,211,160,.14); border-color: #5FD3A0; color: #5FD3A0; }
+.sod-grid button.ok:hover, .sod-grid button.ok:focus-visible, .sod-grid button.on { background: rgba(212,169,79,.2); border-color: #D4A94F; color: #D4A94F; transform: scale(1.08); }
+.sod-box .sod-rule { color: #E9E6DC; text-transform: none; letter-spacing: .02em; font-size: .86rem; min-height: 2.8em; margin-top: .5rem; }
+.sod-title { font-family: var(--display); font-size: clamp(1.7rem, 5vw, 3rem); font-weight: 600; line-height: 1.1; color: #D4A94F; min-height: 2.3em; margin-top: 1rem; }
+.sod-box p { color: #9BA3B8; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; }
+.confetti { position: fixed; top: 40%; left: 50%; width: 9px; height: 14px; pointer-events: none; animation: confetti 1.9s cubic-bezier(.1,.7,.3,1) forwards; }
+.log-box { width: min(940px, 100%); background: #070B16; border: 1px solid rgba(212,169,79,.5); border-radius: 16px; padding: 1.4rem; font-family: var(--mono); font-size: .78rem; }
+.log-box h2 { font-family: var(--mono); font-size: .82rem; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; color: #D4A94F; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.log-box h2 button { color: #9BA3B8; font-size: 1.3rem; width: 32px; height: 32px; }
+.log-grid { display: grid; grid-template-columns: 1fr 150px; gap: 1.2rem; margin-top: 1rem; align-items: start; }
+.log-lines { display: grid; gap: .6rem; color: #5FD3A0; white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.6; }
+.log-grid figure { margin: 0; color: #9BA3B8; font-size: .68rem; }
+.log-grid img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 28% 30%; border-radius: 10px; border: 1px solid rgba(212,169,79,.5); margin-bottom: .4rem; }
+@media (max-width: 600px) { .log-grid { grid-template-columns: 1fr; } .log-grid figure { max-width: 180px; } .sod-grid { grid-template-columns: repeat(6, 1fr); max-width: max(240px, calc(100vh - 400px)); } .sod-grid button { font-size: .5rem; } }
+#toast { position: fixed; left: 50%; bottom: 5.2rem; z-index: 95; transform: translate(-50%, 30px); opacity: 0; background: var(--text); color: var(--bg); padding: .8rem 1.2rem; border-radius: 999px; font-family: var(--mono); font-size: .76rem; letter-spacing: .04em; pointer-events: none; transition: transform .7s var(--spring), opacity .3s; max-width: calc(100vw - 2rem); text-align: center; }
+#toast.show { transform: translate(-50%, 0); opacity: 1; }
+
+/* Custom cursor: only on devices with a mouse */
+.cur, .cur-glow { position: fixed; left: 0; top: 0; pointer-events: none; z-index: 200; opacity: 0; transition: opacity .3s; }
+.has-cursor .cur.live, .has-cursor .cur-glow.live { opacity: 1; }
+.has-cursor, .has-cursor * { cursor: none !important; }
+.has-cursor input, .has-cursor textarea { cursor: text !important; }
+.cur-glow { width: 160px; height: 160px; margin: -80px 0 0 -80px; border-radius: 50%; background: radial-gradient(circle, var(--gold) 0%, transparent 65%); z-index: 199; }
+.has-cursor .cur-glow.live { opacity: .13; }
+.cur-ring { position: absolute; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; background: var(--gold); display: grid; place-items: center; color: var(--on-gold); transition: width .5s var(--spring), height .5s var(--spring), margin .5s var(--spring), background .25s, border-color .25s; border: 1.5px solid var(--gold); }
+.cur-ring svg { width: 18px; height: 18px; position: absolute; opacity: 0; transform: scale(.4); transition: opacity .2s, transform .5s var(--spring); }
+.cur.hot .cur-ring { width: 44px; height: 44px; margin: -22px 0 0 -22px; background: var(--gold-soft); }
+.cur[data-ctx] .cur-ring { width: 38px; height: 38px; margin: -19px 0 0 -19px; }
+.cur[data-ctx].hot .cur-ring { width: 50px; height: 50px; margin: -25px 0 0 -25px; }
+.cur[data-ctx="magnify"] .i-magnify, .cur[data-ctx="key"] .i-key, .cur[data-ctx="shield"] .i-shield, .cur[data-ctx="note"] .i-note, .cur[data-ctx="lock"] .i-lock { opacity: 1; transform: none; }
+.cur.text { opacity: 0 !important; }
+
+/* ============================== 17. KEYFRAMES + REDUCED MOTION ============================== */
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 currentColor; } 70% { box-shadow: 0 0 0 9px transparent; } 100% { box-shadow: 0 0 0 0 transparent; } }
+.led, .status-dot { color: var(--ok); } .ctrl.locked .led { color: var(--warn); }
+@keyframes blink { 50% { opacity: 0; } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes fade { from { opacity: 0; } }
+@keyframes chatIn { from { opacity: 0; transform: translateY(24px) scale(.94); } }
+@keyframes stampIn { 0% { opacity: 0; transform: rotate(-20deg) scale(2.8); } 60% { opacity: 1; transform: rotate(-8deg) scale(.9); } 100% { opacity: 1; transform: rotate(-8deg) scale(1); } }
+@keyframes stampIn2 { 0% { opacity: 0; transform: rotate(-14deg) scale(2.6); } 60% { opacity: 1; transform: rotate(-3deg) scale(.92); } 100% { opacity: 1; transform: rotate(-3deg) scale(1); } }
+@keyframes confetti { to { transform: translate(var(--x), var(--y)) rotate(var(--rot)); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; transition-delay: 0s !important; }
+  .reveal, .hero [data-in], .hero .seal[data-in] { opacity: 1; transform: none; }
+  .seal-ring { animation: none; }
+}
+</style>
+<noscript><style>#boot { display: none; } .hero [data-in], .reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
+</head>
+
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- The role-map network graph: faint background layer, and the navigation when the map is open -->
+<canvas id="graph" aria-hidden="true"></canvas>
+<div id="mapLayer" hidden>
+  <nav id="mapNodes" aria-label="Role map: choose a section"></nav>
+  <p class="map-hint mono">Role map · select a node to travel there · Esc to close</p>
+</div>
+
+<!-- Boot screen: the access request -->
+<div id="boot" role="dialog" aria-label="Access request in progress">
+  <div class="shutter top"></div><div class="shutter bot"></div>
+  <div class="boot-in" aria-live="polite">
+    <p class="boot-line" id="bootL1">&nbsp;</p>
+    <p class="boot-line" id="bootL2">&nbsp;</p>
+    <p class="boot-name" id="bootName" aria-label="Khetrabasi Reddy">&nbsp;</p>
+    <p class="boot-line" id="bootL3">&nbsp;</p>
+    <div class="boot-bar"><i id="bootBar"></i></div>
+    <p class="boot-result" id="bootRes">&nbsp;</p>
+  </div>
+  <button class="boot-skip" id="bootSkip">Skip intro</button>
+</div>
+
+<!-- Firefighter banner (hidden Easter egg) -->
+<div id="ffBanner" hidden role="status">
+  <span>Firefighter mode · Emergency access expires in <b id="ffSec">60</b> seconds</span>
+  <button id="ffRevoke">Revoke now</button>
+</div>
+
+<header id="bar">
+  <a class="brand" href="#home" aria-label="GK, back to top">GK</a>
+  <span class="here mono">/ <b id="hereLabel">Home</b></span>
+  <div class="bar-actions">
+    <button class="icon-btn mono magnetic" id="mapBtn" aria-expanded="false" aria-controls="mapLayer">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="18" r="2.2"/><path d="M11 7 6 16M13 7l5 9M7.2 18h9.6"/></svg>
+      <span id="mapBtnLabel">Role map</span>
+    </button>
+    <button class="icon-btn magnetic" id="soundBtn" aria-pressed="false" aria-label="Interface sounds are off. Turn on"></button>
+    <button class="icon-btn magnetic" id="themeBtn" aria-label="Switch between dark and light theme"></button>
+  </div>
+  <i id="progress" aria-hidden="true"></i>
+</header>
+
+<main id="main">
+
+  <!-- 1. HERO -->
+  <section id="home" class="hero" data-node="Home">
+    <div class="wrap">
+      <p class="eyebrow mono" data-in style="--i:0"><i class="status-dot" aria-hidden="true"></i><span>Access granted · Bangalore, India</span></p>
+      <h1 class="hero-name" aria-label="Khetrabasi Reddy">
+        <span class="hn-line" data-in style="--i:1" aria-hidden="true">Khetrabasi</span>
+        <span class="hn-row">
+          <button class="seal" id="seal" data-in style="--i:2" aria-label="Profile photo of Khetrabasi Reddy">
+            <svg class="seal-ring" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="ringPath" d="M100,100 m-88,0 a88,88 0 1,1 176,0 a88,88 0 1,1 -176,0"/></defs><text><textPath href="#ringPath" id="sealText" textLength="548"></textPath></text></svg>
+            <span class="seal-photo" id="sealPhoto"><b aria-hidden="true">GK</b></span>
+          </button>
+          <span class="hn-line" data-in style="--i:3" aria-hidden="true">Reddy</span>
+        </span>
+      </h1>
+      <p class="hero-title" data-in style="--i:4" id="heroTitle"></p>
+      <p class="hero-typed" data-in style="--i:5"><span class="pre">Authorised for</span><span id="typed"></span><i class="caret" aria-hidden="true"></i></p>
+      <p class="hero-tag" data-in style="--i:6" id="heroTag"></p>
+      <div class="hero-cta" data-in style="--i:7">
+        <a class="btn solid magnetic" href="#work">View my work</a>
+        <a class="btn magnetic" href="#contact">Get in touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. ABOUT -->
+  <section id="about" data-node="About" aria-labelledby="aboutH">
+    <div class="pin-wrap" id="pinWrap">
+      <div class="pin">
+        <span class="about-ghost" id="aboutGhost" aria-hidden="true">01</span>
+        <div class="wrap about-grid">
+          <div>
+            <p class="eyebrow mono">01 · Access profile</p>
+            <h2 id="aboutH" tabindex="-1">About me</h2>
+            <ol class="about-steps" id="aboutSteps"></ol>
+          </div>
+          <div class="about-panels" id="aboutPanels"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. SKILLS -->
+  <section id="skills" data-node="Skills" data-cursor="shield" aria-labelledby="skillsH">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="eyebrow mono">02 · Control dashboard</p>
+        <h2 id="skillsH" tabindex="-1">Skills &amp; expertise</h2>
+        <p class="lead">Every skill here is a control you can test. Hover a switch to see what it does, flip it, or run the control test and watch it pass.</p>
+      </header>
+      <div class="console reveal">
+        <div class="console-top mono"><span>GRC control panel</span><span id="ctrlCount"></span><span class="ok" id="consoleState" aria-live="polite"><i class="led" aria-hidden="true"></i><span>All controls operating</span></span></div>
+        <div class="dash" id="dash"></div>
+        <div class="roadmap-head" id="roadmap" data-cursor="lock">
+          <h3 tabindex="-1" id="roadmapH">Currently unlocking</h3>
+          <p>Modules I am working towards. They are learning goals, not current skills.</p>
+        </div>
+        <div class="dash" id="dashRoadmap" data-cursor="lock"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. EXPERIENCE -->
+  <section id="experience" data-node="Experience" aria-labelledby="expH">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="eyebrow mono">03 · Access path</p>
+        <h2 id="expH" tabindex="-1">Experience</h2>
+        <p class="lead">One continuous path. Scroll to travel along it, and each milestone is approved as you arrive.</p>
+        <p class="path-meta mono"><span><b id="expRange"></b></span><span id="expDur"></span><span>Status: active</span></p>
+      </header>
+      <div class="path" id="path" role="list"></div>
+    </div>
+  </section>
+
+  <!-- 5. WORK -->
+  <section id="work" data-node="Work" data-cursor="magnify" aria-labelledby="workH">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="eyebrow mono">04 · Case files</p>
+        <h2 id="workH" tabindex="-1">Featured work</h2>
+        <p class="lead">Client names stay redacted. Open a file to declassify the problem, the approach and the audit result.</p>
+      </header>
+      <div class="cases" id="cases"></div>
+    </div>
+  </section>
+
+  <!-- 6. EDUCATION -->
+  <section id="education" data-node="Education" aria-labelledby="eduH">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="eyebrow mono">05 · Credentials on file</p>
+        <h2 id="eduH" tabindex="-1">Education &amp; learning</h2>
+      </header>
+      <div class="edu" id="edu"></div>
+    </div>
+  </section>
+
+  <!-- 7. ACHIEVEMENTS -->
+  <section id="achievements" data-node="Achievements" aria-labelledby="achH">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="eyebrow mono">06 · Audit summary</p>
+        <h2 id="achH" tabindex="-1">Achievements</h2>
+      </header>
+      <ul class="ledger" id="ledger"></ul>
+      <ul class="highlights reveal" id="highlights"></ul>
+    </div>
+  </section>
+
+  <!-- 8. OFF THE CLOCK -->
+  <section id="offclock" data-node="Off the clock" aria-labelledby="offH">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="eyebrow mono">07 · Personal access profile</p>
+        <h2 id="offH" tabindex="-1">Off the clock</h2>
+        <p class="lead">The roles I hold outside working hours. No approval workflow required.</p>
+      </header>
+      <div class="off">
+        <article class="panel reveal" data-cursor="note">
+          <p class="mono">Role: pianist <span>In progress</span></p>
+          <h3>Piano, by ear</h3>
+          <p id="pianoText"></p>
+          <div class="piano" id="piano" role="group" aria-label="Playable piano keyboard"></div>
+          <p class="piano-hint mono">Click a key to play. With sound switched on, hovering plays too.</p>
+        </article>
+        <article class="panel reveal" style="--d:1">
+          <p class="mono">Role: fast typist <span id="typeBadge"></span></p>
+          <h3>Beat my typing speed</h3>
+          <p id="typeIntro"></p>
+          <div class="type-text" id="typeText" aria-hidden="true"></div>
+          <label class="sr" for="typeInput">Type the sentence shown above</label>
+          <input class="type-input" id="typeInput" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Start typing to begin the timer">
+          <div class="type-stats mono"><span>Speed <b id="typeWpm">0</b> WPM</span><span>Progress <b id="typePct">0</b>%</span><button class="btn sm ghost" id="typeNew" type="button">New sentence</button></div>
+          <p class="type-result" id="typeResult" aria-live="polite"></p>
+        </article>
+        <article class="panel shelf-wrap reveal">
+          <p class="mono">Role: viewer and reader</p>
+          <h3>The shelf</h3>
+          <p id="shelfNote"></p>
+          <div class="shelf" id="shelf"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. CONTACT -->
+  <section id="contact" data-node="Contact" data-cursor="key" aria-labelledby="contactH">
+    <div class="wrap contact">
+      <div class="reveal">
+        <p class="eyebrow mono">08 · Request access</p>
+        <h2 id="contactH" tabindex="-1">Get in touch</h2>
+        <p class="lead">Questions about SAP GRC, a project to discuss, or just a hello. Every request gets reviewed.</p>
+        <div class="contact-links" id="contactLinks"></div>
+      </div>
+      <form class="panel form reveal" id="contactForm" style="--d:1">
+        <p class="mono" style="color:var(--gold)">Access request form</p>
+        <label><span class="mono">Your name</span><input name="name" required autocomplete="name"></label>
+        <label><span class="mono">Reason for access</span><textarea name="message" required placeholder="What would you like to talk about?"></textarea></label>
+        <button class="btn solid magnetic" type="submit">Submit request</button>
+        <small>This opens your email app with the message ready to send. Nothing is stored on this site.</small>
+        <div class="form-alt" id="formAlt" hidden>
+          <p class="mono">Email app didn&rsquo;t open? Send it another way:</p>
+          <div><a class="btn sm" id="altGmail" target="_blank" rel="noopener" href="#">Open in Gmail</a><a class="btn sm" id="altOutlook" target="_blank" rel="noopener" href="#">Open in Outlook</a><button class="btn sm ghost" id="altCopy" type="button">Copy message</button></div>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <p class="signoff">Thanks for visiting. No conflicts were found during your session.</p>
+    <nav class="mono" aria-label="Quick links" id="footNav"></nav>
+    <a class="btn sm magnetic" href="#home">Back to top ↑</a>
+    <p>© <span id="year"></span> Khetrabasi Reddy. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Ask GK chatbot -->
+<button id="chatFab" class="magnetic" aria-expanded="false" aria-controls="chat">&gt;_ Ask GK</button>
+<section id="chat" hidden role="dialog" aria-label="Ask GK, a terminal-style assistant">
+  <header><i class="led" aria-hidden="true"></i><span>ask-gk · secure terminal</span><button id="chatClose" aria-label="Close Ask GK">×</button></header>
+  <div id="chatLog" role="log" aria-live="polite" data-lenis-prevent></div>
+  <div id="chatChips" data-lenis-prevent></div>
+  <form id="chatForm">
+    <span aria-hidden="true">&gt;</span>
+    <input id="chatInput" autocomplete="off" aria-label="Ask a question about GK" placeholder="Ask about skills, projects, roadmap" maxlength="200">
+    <button type="submit">Send</button>
+  </form>
+</section>
+
+<div id="toast" role="status"></div>
+<div class="cur-glow" aria-hidden="true"></div>
+<div class="cur" aria-hidden="true"><div class="cur-ring">
+  <svg class="i-magnify" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5.5 5.5"/></svg>
+  <svg class="i-key" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="15" r="4"/><path d="m11 12 8-8m-3 3 3 3m-6 0 2 2"/></svg>
+  <svg class="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.700 7-5.500 7-10V6z"/><path d="m9 12 2.200 2.200L15.500 10"/></svg>
+  <svg class="i-note" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l10-2v13"/><circle cx="6.500" cy="18" r="2.500"/><circle cx="16.500" cy="16" r="2.500"/></svg>
+  <svg class="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+</div></div>
+
+<noscript><div style="position:relative;z-index:5;padding:2rem;max-width:40rem;margin:auto">This site is interactive and needs JavaScript. You can still reach Khetrabasi Reddy at reddykhetrabasi@gmail.com or linkedin.com/in/khetrabasi-reddy.</div></noscript>
+
+<!-- Lenis smooth scrolling (optional: the site works without it) -->
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js" defer></script>
+
+<script>
+/* =====================================================================================
+   SITE LOGIC. Content lives in the GK data object near the top of this file.
+   Hidden Easter eggs (not shown on the page itself; the Ask GK chatbot reveals them when asked):
+     1. Type S, O, D anywhere        -> full-screen segregation of duties scan.
+     2. Konami code (up up down down left right left right B A) -> Firefighter mode for 60s.
+     3. Click the profile photo five times -> the hidden audit log of fun facts.
+   ===================================================================================== */
+document.addEventListener('DOMContentLoaded', function () {
+'use strict';
+
+/* ---------- helpers ---------- */
+const html = document.documentElement;
+const $ = (s, r) => (r || document).querySelector(s);
+const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+const lerp = (a, b, t) => a + (b - a) * t;
+const wait = ms => new Promise(r => setTimeout(r, ms));
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const FINE = matchMedia('(hover: hover) and (pointer: fine)').matches;
+const safe = (name, fn) => { try { fn(); } catch (e) { console.error('[GK] ' + name, e); } };
+const store = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
+const P = GK.profile;
+
+const ICON = {
+  sun: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.500 1.500m11 11L19 19M5 19l1.500-1.500m11-11L19 5"/></svg>',
+  moon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 14.500A8 8 0 0 1 9.500 4a8 8 0 1 0 10.500 10.500z"/></svg>',
+  soundOn: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.500 8.500a5 5 0 0 1 0 7M19 6a8.500 8.500 0 0 1 0 12"/></svg>',
+  soundOff: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="m17 9.500 5 5m0-5-5 5"/></svg>',
+  lock: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>'
+};
+
+/* ---------- text scramble (used on the boot name, labels and hover) ---------- */
+const GLYPHS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#%&$@/<>*';
+function scramble(node, text, dur) {
+  if (RM) { node.textContent = text; return Promise.resolve(); }
+  cancelAnimationFrame(node._scr);
+  return new Promise(res => {
+    const t0 = performance.now(); dur = dur || 600;
+    (function step(now) {
+      const p = Math.min(1, (now - t0) / dur), n = Math.floor(p * text.length);
+      let out = text.slice(0, n);
+      for (let i = n; i < text.length; i++) out += text[i] === ' ' ? ' ' : GLYPHS[Math.random() * GLYPHS.length | 0];
+      node.textContent = out;
+      if (p < 1) node._scr = requestAnimationFrame(step); else { node.textContent = text; res(); }
+    })(t0);
+  });
+}
+
+/* ---------- sound (Web Audio, off by default) ---------- */
+const Sound = {
+  on: false, ctx: null,
+  ensure() {
+    if (!this.ctx) { const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return null; this.ctx = new AC(); }
+    if (this.ctx.state === 'suspended') this.ctx.resume();
+    return this.ctx;
+  },
+  tone(f, dur, type, vol, when, force) {
+    if (!this.on && !force) return;
+    const c = this.ensure(); if (!c) return;
+    const o = c.createOscillator(), g = c.createGain(), t = c.currentTime + (when || 0);
+    o.type = type || 'sine'; o.frequency.value = f;
+    g.gain.setValueAtTime(0.0001, t); g.gain.linearRampToValueAtTime(vol, t + 0.012); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    o.connect(g); g.connect(c.destination); o.start(t); o.stop(t + dur + 0.05);
+  },
+  tick() { this.tone(1500, 0.04, 'square', 0.012); },
+  click() { this.tone(520, 0.09, 'triangle', 0.045); },
+  stamp() { this.tone(95, 0.2, 'sine', 0.14); this.tone(62, 0.24, 'triangle', 0.09, 0.02); },
+  grant() { [523.25, 659.25, 783.99].forEach((f, i) => this.tone(f, 0.5, 'sine', 0.045, i * 0.09)); },
+  alarm() { [440, 330, 440, 330].forEach((f, i) => this.tone(f, 0.16, 'sawtooth', 0.03, i * 0.17)); },
+  note(f, force) { this.tone(f, 1.2, 'triangle', 0.13, 0, force); this.tone(f * 2, 0.6, 'sine', 0.03, 0, force); }
+};
+
+/* ---------- toast ---------- */
+let toastT;
+function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 3600); }
+
+/* ---------- copy to clipboard (with a fallback for pages opened straight from a file) ---------- */
+function copyText(text, msg) {
+  const done = () => toast(msg), old = () => {
+    const t = document.createElement('textarea'); t.value = text; t.style.cssText = 'position:fixed;opacity:0'; document.body.appendChild(t); t.select();
+    try { document.execCommand('copy'); done(); } catch (e) { toast('Could not copy. Please select the text manually.'); }
+    t.remove();
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, old); else old();
+}
+
+/* ---------- smooth scroll (Lenis if it loaded) and scroll locking ---------- */
+let lenis = null;
+safe('lenis', () => { if (window.Lenis && FINE && !RM) lenis = new window.Lenis({ lerp: 0.11 }); });
+let locks = 0;
+function lockScroll(on) {
+  locks = Math.max(0, locks + (on ? 1 : -1));
+  html.classList.toggle('locked', locks > 0);
+  if (lenis) { if (locks > 0) lenis.stop(); else lenis.start(); }
+}
+function goTo(id, immediate) {
+  const t = document.getElementById(id); if (!t) return;
+  const off = id === 'home' ? 0 : -56;
+  if (lenis) lenis.scrollTo(id === 'home' ? 0 : t, { offset: off, immediate: !!immediate, force: true });
+  else window.scrollTo({ top: id === 'home' ? 0 : t.getBoundingClientRect().top + window.scrollY + off, behavior: (immediate || RM) ? 'auto' : 'smooth' });
+}
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[href^="#"]'); if (!a) return;
+  const id = a.getAttribute('href').slice(1); if (!id || !document.getElementById(id)) return;
+  e.preventDefault(); Sound.click(); goTo(id);
+});
+
+/* =====================================================================================
+   RENDER: build every section from the GK data object
+   ===================================================================================== */
+const SECTIONS = $$('main section[data-node]').map(s => ({ id: s.id, label: s.dataset.node, el: s }));
+
+safe('hero', () => {
+  $('#heroTitle').textContent = P.title;
+  $('#heroTag').textContent = P.tagline;
+  $('#sealText').textContent = P.sealText;
+  const img = new Image();
+  img.alt = P.photoAlt; img.decoding = 'async';
+  const place = () => {
+    const ar = img.naturalHeight / img.naturalWidth, c = P.photoCrop;
+    img.style.width = c.zoom * 100 + '%';
+    img.style.left = 50 - c.x * c.zoom * 100 + '%';
+    img.style.top = 50 - c.y * c.zoom * ar * 100 + '%';
+    const b = $('#sealPhoto b'); if (b) b.remove();
+    $('#sealPhoto').appendChild(img);
+  };
+  img.onload = place; img.src = P.photo;      // if the photo is missing, the "GK" initials stay
+  $('#year').textContent = new Date().getFullYear();
+  $('#footNav').innerHTML = SECTIONS.slice(1).map(s => `<a href="#${s.id}">${esc(s.label)}</a>`).join('');
+});
+
+safe('about', () => {
+  $('#aboutSteps').innerHTML = GK.about.map((a, i) => `<li><button class="mono${i ? '' : ' on'}" data-i="${i}"><i>0${i + 1}</i>${esc(a.key)}</button></li>`).join('');
+  $('#aboutPanels').innerHTML = GK.about.map((a, i) => `<article class="about-panel${i ? '' : ' on'}"><p class="mono">0${i + 1} / 0${GK.about.length} · ${esc(a.key)}</p><h3>${esc(a.title)}</h3><p>${esc(a.text)}</p></article>`).join('');
+});
+
+/* Skills dashboard */
+const arc = (a1, a2) => { const r = 40, p = a => [50 + r * Math.cos(a * Math.PI / 180), 50 + r * Math.sin(a * Math.PI / 180)].map(n => n.toFixed(2)).join(' '); return `M${p(a1)} A${r} ${r} 0 0 1 ${p(a2)}`; };
+const NEEDLE = { 0: -80, 1: -60, 2: 0, 3: 60 };
+safe('skills', () => {
+  const gauge = lvl => `<svg class="gauge" viewBox="0 0 100 58" role="img" aria-label="Proficiency: ${esc(GK.levels[lvl] || '')}">
+    <path class="seg${lvl >= 1 ? ' lit' : ''}" d="${arc(184, 236)}"/><path class="seg${lvl >= 2 ? ' lit' : ''}" d="${arc(244, 296)}"/><path class="seg${lvl >= 3 ? ' lit' : ''}" d="${arc(304, 356)}"/>
+    <line class="needle" x1="50" y1="50" x2="50" y2="18"/><circle cx="50" cy="50" r="3.5"/></svg>`;
+  $('#dash').innerHTML = GK.skills.map((s, i) => `
+    <article class="ctrl" data-id="${esc(s.id)}">
+      <div class="ctrl-top mono"><i class="led" aria-hidden="true"></i><span>CTRL-${String(i + 1).padStart(2, '0')}</span><span class="state">Operating effectively</span></div>
+      <div class="ctrl-main">${gauge(s.level || 1)}<div><h3>${esc(s.name)}</h3><span class="level mono">${esc(GK.levels[s.level || 1])}</span><p>${esc(s.note || '')}</p></div></div>
+      <ul class="toggles">${(s.items || []).map((it, j) => `<li><button class="tog" role="switch" aria-checked="true" data-j="${j}"><span class="tog-track" aria-hidden="true"></span>${esc(it.name)}</button></li>`).join('')}</ul>
+      <p class="readout mono" aria-live="polite">Ready. Hover a switch or run the test.</p>
+      <button class="btn sm run">Run control test</button>
+    </article>`).join('');
+  $('#dashRoadmap').innerHTML = GK.roadmap.map((s, i) => `
+    <article class="ctrl locked" data-id="${esc(s.id)}">
+      <div class="ctrl-top mono"><i class="led" aria-hidden="true"></i><span>REQ-${String(i + 1).padStart(2, '0')}</span><span class="state">${esc(s.status)}</span></div>
+      <div class="ctrl-main"><span class="lock">${ICON.lock}</span><div><h3>${esc(s.name)}</h3><span class="level mono">Locked · not a current skill</span><p>${esc(s.note || '')}</p></div></div>
+      <p class="readout mono" aria-live="polite">Awaiting provisioning.</p>
+      <button class="btn sm ghost status">Check request status</button>
+    </article>`).join('');
+  $('#ctrlCount').textContent = `${GK.skills.length} active · ${GK.roadmap.length} pending`;
+  if (!GK.roadmap.length) { $('#roadmap').hidden = true; $('#dashRoadmap').hidden = true; }
+
+  const setNeedle = (card, lvl) => { const n = $('.needle', card); if (n) n.style.transform = `rotate(${NEEDLE[lvl]}deg)`; };
+  // the line at the top of the panel counts how many controls currently have an open deficiency
+  const consoleState = () => {
+    const n = $$('#dash .ctrl.failed').length, el = $('#consoleState');
+    el.classList.toggle('warn', n > 0);
+    el.lastElementChild.textContent = n ? `${n} deficienc${n > 1 ? 'ies' : 'y'} open` : 'All controls operating';
+  };
+  const say = (card, text, tone) => { const out = $('.readout', card); out.textContent = text; out.className = 'readout mono' + (tone ? ' ' + tone : ''); };
+  /* The control test. Every switch that is on passes. A switch that has been turned off is an
+     exception: the control fails with a deficiency, and "Remediate and retest" fixes it. */
+  async function runTest(card, skill) {
+    if (card._busy) return; card._busy = true;
+    const togs = $$('.tog', card), btn = $('.run', card), state = $('.state', card);
+    if (card.classList.contains('failed')) {              // remediation: switch the failed items back on first
+      for (const t of togs) if (t.getAttribute('aria-checked') !== 'true') {
+        t.setAttribute('aria-checked', 'true'); t.classList.remove('fail'); Sound.click();
+        say(card, `Remediating · ${skill.items[+t.dataset.j].name} switched back on`); await wait(RM ? 0 : 420);
+      }
+    }
+    card.classList.add('testing'); togs.forEach(t => t.classList.remove('fail'));
+    setNeedle(card, 0); say(card, 'Testing control...');
+    const failed = [];
+    for (let i = 0; i < togs.length; i++) {
+      const on = togs[i].getAttribute('aria-checked') === 'true';
+      togs[i].classList.add('ping'); Sound.tick();
+      say(card, `Testing ${i + 1}/${togs.length} · ${skill.items[i].name}`);
+      await wait(RM ? 0 : 280); togs[i].classList.remove('ping');
+      if (!on) { togs[i].classList.add('fail'); failed.push(skill.items[i].name); }
+    }
+    card.classList.remove('testing');
+    if (failed.length) {
+      card.classList.add('failed'); state.textContent = 'Deficiency noted'; btn.textContent = 'Remediate and retest';
+      say(card, `Exception found · ${failed.join(', ')} not operating · ${failed.length} deficienc${failed.length > 1 ? 'ies' : 'y'}`, 'bad');
+      Sound.stamp();
+    } else {
+      card.classList.remove('failed'); state.textContent = 'Operating effectively'; btn.textContent = 'Run control test';
+      setNeedle(card, skill.level || 1);
+      say(card, `Test passed · ${GK.levels[skill.level || 1]} · operating effectively`, 'ok');
+      Sound.grant();
+    }
+    consoleState(); card._busy = false;
+  }
+  $$('#dash .ctrl').forEach(card => {
+    const skill = GK.skills.find(s => s.id === card.dataset.id);
+    $('.run', card).addEventListener('click', () => runTest(card, skill));
+    $$('.tog', card).forEach(t => {
+      const it = skill.items[+t.dataset.j], show = () => { if (!card._busy) say(card, `${it.name} · ${it.desc}`); };
+      t.addEventListener('pointerenter', () => { show(); Sound.tick(); }); t.addEventListener('focus', show);
+      t.addEventListener('click', () => {
+        if (card._busy) return;
+        const on = t.getAttribute('aria-checked') !== 'true'; t.setAttribute('aria-checked', on);
+        Sound.click();
+        say(card, `${it.name} · ${it.desc} · monitoring ${on ? 'on' : 'paused. Run the test to see the effect'}`);
+      });
+    });
+    // the needle swings to its level the first time the module scrolls into view
+    new IntersectionObserver((en, ob) => { if (en[0].isIntersecting) { setTimeout(() => setNeedle(card, skill.level || 1), 250); ob.disconnect(); } }, { threshold: 0.4 }).observe(card);
+  });
+  $$('#dashRoadmap .ctrl').forEach(card => $('.status', card).addEventListener('click', () => {
+    Sound.tick(); scramble($('.readout', card), 'Provisioning in progress. Check back soon.', 500);
+  }));
+});
+
+/* Experience: milestones = experience, then certifications, then roadmap (pending) */
+safe('experience', () => {
+  const start = new Date(P.startDate), now = new Date();
+  let months = (now.getFullYear() - start.getFullYear()) * 12 + now.getMonth() - start.getMonth();
+  months = Math.max(0, months);
+  const y = Math.floor(months / 12), m = months % 12;
+  $('#expRange').textContent = start.toLocaleString('en-GB', { month: 'short', year: 'numeric' }) + ' – Present';
+  $('#expDur').textContent = [y ? `${y} yr${y > 1 ? 's' : ''}` : '', m ? `${m} mo${m > 1 ? 's' : ''}` : ''].filter(Boolean).join(' ') || 'Just started';
+  const ms = []
+    .concat(GK.experience.map(e => ({ tag: e.area, title: e.role, text: e.text })))
+    .concat((GK.certifications || []).map(c => ({ tag: 'Certification' + (c.year ? ' · ' + c.year : ''), title: c.name, text: c.note || '' })))
+    .concat(GK.roadmap.map(r => ({ tag: 'Next on the path', title: r.name, text: r.note, pending: r.status })));
+  $('#path').innerHTML = `<svg aria-hidden="true"><path class="p-base"/><path class="p-glow"/><circle class="p-dot" r="6"/></svg>` + ms.map((x, i) => `
+    <div role="listitem" class="ms${x.pending ? ' pending' : ''}"><span class="ms-dot" aria-hidden="true"></span>
+      <div class="ms-card"><p class="mono">Milestone ${String(i + 1).padStart(2, '0')} · ${esc(x.tag)}</p><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p>
+      <span class="stamp">${esc(x.pending || 'Approved')}</span></div></div>`).join('');
+});
+
+/* Work: case files */
+safe('work', () => {
+  const sentences = t => (t.match(/[^.!?]+[.!?]+|[^.!?]+$/g) || [t]).map(s => `<span class="redact">${esc(s.trim())}</span>`).join(' ');
+  $('#cases').innerHTML = GK.projects.map((p, i) => `
+    <article class="case reveal" data-code="FILE ${esc(p.code)}" style="--d:${i % 3}">
+      <button class="case-head" aria-expanded="false" aria-controls="case-${esc(p.id)}">
+        <span class="mono">${esc(p.type)} · Classified</span><h3>${esc(p.title)}</h3>
+        <span class="case-open mono"><span>Open file</span><i aria-hidden="true">+</i></span>
+      </button>
+      <div class="case-body" id="case-${esc(p.id)}"><div class="case-clip"><div class="case-inner">
+        <div class="case-cover mono" aria-hidden="true">Classified · audit file</div>
+        <p class="case-client mono">Client: <span class="redact" aria-label="name withheld">XXXXXXXXXXXX</span> · name withheld</p>
+        <div><h4>Problem</h4><p>${sentences(p.problem)}</p></div>
+        <div><h4>Approach</h4><p>${sentences(p.approach)}</p></div>
+        <div><h4>Outcome</h4><p>${sentences(p.outcome)}</p></div>
+        <p class="verdict mono"><span>Audit result</span><b>${esc(p.result)}</b></p>
+      </div></div></div>
+    </article>`).join('');
+  $$('.case').forEach(c => {
+    const head = $('.case-head', c), lines = $$('.case-inner div .redact', c);
+    let timers = [];
+    head.addEventListener('click', () => {
+      const open = !c.classList.contains('open');
+      c.classList.toggle('open', open); head.setAttribute('aria-expanded', open);
+      $('.case-open span', c).textContent = open ? 'Close file' : 'Open file';
+      timers.forEach(clearTimeout); timers = [];
+      Sound.click();
+      if (!open) { c.classList.remove('done'); lines.forEach(l => l.classList.remove('clear')); return; }
+      // un-redact line by line, paced roughly to reading speed
+      let t = RM ? 0 : 900;
+      lines.forEach(l => { timers.push(setTimeout(() => { l.classList.add('clear'); Sound.tick(); }, t)); t += RM ? 0 : 260 + l.textContent.length * 7; });
+      timers.push(setTimeout(() => { c.classList.add('done'); Sound.stamp(); }, t + 150));
+      setTimeout(refreshLayout, 700);
+    });
+  });
+});
+
+safe('education', () => {
+  const certs = GK.certifications || [];
+  $('#edu').innerHTML = GK.education.map(e => `<div class="edu-item reveal"><p class="mono">Degree · ${esc(e.year)}</p><h3>${esc(e.title)}</h3><p>${esc(e.note || '')}</p></div>`).join('')
+    + certs.map(c => `<div class="edu-item reveal"><p class="mono">Certification${c.year ? ' · ' + esc(c.year) : ''}</p><h3>${esc(c.name)}</h3><p>${esc(c.note || '')}</p></div>`).join('')
+    + `<div class="edu-item reveal" style="--d:1"><p class="mono">Continuous learning · always on</p><h3>Learning by doing</h3><p>${esc(GK.learningNote)}</p></div>`;
+});
+
+safe('achievements', () => {
+  $('#ledger').innerHTML = GK.achievements.map((a, i) => `
+    <li class="reveal" style="--d:${i % 3}"><span class="num" data-count="${a.value}" data-from="${a.from != null ? a.from : 0}" data-pre="${esc(a.prefix || '')}" data-suf="${esc(a.suffix || '')}" aria-label="${esc((a.prefix || '') + a.value + (a.suffix || ''))}">${esc(a.prefix || '')}${a.from != null ? a.from : 0}${esc(a.suffix || '')}</span>
+    <p>${esc(a.label)}</p><span class="mono">Verified</span></li>`).join('');
+  $('#highlights').innerHTML = GK.highlights.map(h => `<li>${esc(h)}</li>`).join('');
+  const io = new IntersectionObserver(en => en.forEach(e => {
+    if (!e.isIntersecting) return; io.unobserve(e.target);
+    const n = e.target, to = +n.dataset.count, from = +n.dataset.from, pre = n.dataset.pre, suf = n.dataset.suf;
+    if (RM) { n.textContent = pre + to + suf; return; }
+    const t0 = performance.now(), dur = 1700;
+    (function step(now) {
+      const p = Math.min(1, (now - t0) / dur), ez = 1 - Math.pow(1 - p, 4);
+      n.textContent = pre + Math.round(from + (to - from) * ez) + suf;
+      if (p < 1) requestAnimationFrame(step);
+    })(t0);
+  }), { threshold: 0.6 });
+  $$('.num').forEach(n => io.observe(n));
+});
+
+/* Off the clock: piano, typing challenge, shelf */
+safe('piano', () => {
+  $('#pianoText').textContent = GK.offClock.piano;
+  const names = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'], piano = $('#piano');
+  const whites = []; for (let n = 60; n <= 76; n++) if (!names[n % 12].includes('#')) whites.push(n);
+  let w = 0, out = '';
+  for (let n = 60; n <= 76; n++) {
+    const nm = names[n % 12], black = nm.includes('#'), f = (440 * Math.pow(2, (n - 69) / 12)).toFixed(2);
+    if (black) out += `<button class="key black" data-f="${f}" style="left:${(w * 100 / whites.length - 3.2).toFixed(2)}%" aria-label="${nm.replace('#', ' sharp')}"></button>`;
+    else { out += `<button class="key" data-f="${f}" aria-label="${nm}">${nm}</button>`; w++; }
+  }
+  piano.innerHTML = out;
+  const hit = (k, force) => { Sound.note(+k.dataset.f, force); k.classList.add('hit'); setTimeout(() => k.classList.remove('hit'), 220); };
+  piano.addEventListener('pointerdown', e => { const k = e.target.closest('.key'); if (k) { e.preventDefault(); hit(k, true); } });
+  piano.addEventListener('keydown', e => { const k = e.target.closest('.key'); if (k && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); hit(k, true); } });
+  piano.addEventListener('pointerover', e => { const k = e.target.closest('.key'); if (k && Sound.on && e.pointerType === 'mouse') hit(k, false); });
+});
+
+safe('typing', () => {
+  const T = GK.offClock.typing, box = $('#typeText'), inp = $('#typeInput'), res = $('#typeResult');
+  $('#typeBadge').textContent = `Best ${T.best} WPM`;
+  $('#typeIntro').textContent = `I type at about ${T.average} words per minute on average, with a personal best of ${T.best}. Think you can beat that?`;
+  let idx = -1, text = '', t0 = 0, done = false;
+  function load() {
+    idx = (idx + 1) % T.sentences.length; text = T.sentences[idx]; t0 = 0; done = false;
+    inp.value = ''; inp.disabled = false; res.textContent = ''; $('#typeWpm').textContent = '0'; $('#typePct').textContent = '0';
+    paint();
+  }
+  function paint() {
+    const v = inp.value;
+    box.innerHTML = text.split('').map((ch, i) => `<span class="${i < v.length ? (v[i] === ch ? 'ok' : 'bad') : (i === v.length ? 'at' : '')}">${esc(ch)}</span>`).join('');
+  }
+  inp.addEventListener('paste', e => e.preventDefault());
+  inp.addEventListener('input', () => {
+    if (done) return;
+    if (!t0 && inp.value.length) t0 = performance.now();
+    if (inp.value.length > text.length) inp.value = inp.value.slice(0, text.length);
+    paint();
+    const v = inp.value, mins = (performance.now() - t0) / 60000;
+    let correct = 0; for (let i = 0; i < v.length; i++) if (v[i] === text[i]) correct++;
+    const wpm = mins > 0 ? Math.round(correct / 5 / mins) : 0;
+    $('#typeWpm').textContent = v.length > 4 ? wpm : 0;
+    $('#typePct').textContent = Math.round(v.length / text.length * 100);
+    if (v === text) {
+      done = true; inp.disabled = true; $('#typeWpm').textContent = wpm;
+      if (wpm >= T.best) { res.textContent = `${wpm} WPM. Boss level cleared: you beat my personal best of ${T.best}. Respect.`; Sound.grant(); }
+      else if (wpm >= T.average) { res.textContent = `${wpm} WPM. You beat my average of ${T.average}. My personal best of ${T.best} still stands.`; Sound.grant(); }
+      else res.textContent = `${wpm} WPM. My average is ${T.average}, so the record is safe for now. Try another sentence?`;
+    }
+  });
+  $('#typeNew').addEventListener('click', () => { load(); inp.focus(); });
+  load();
+});
+
+safe('shelf', () => {
+  $('#shelfNote').textContent = GK.offClock.shelfNote;
+  $('#shelf').innerHTML = GK.offClock.shelf.map(s => `<div class="tile"><span class="cap">${esc(s.kind)}</span><div><strong>${esc(s.title)}</strong><small>${esc(s.tag)}</small></div></div>`).join('');
+});
+
+safe('contact', () => {
+  $('#contactLinks').innerHTML = `
+    <a href="mailto:${esc(P.email)}"><span class="mono">Email</span><strong>${esc(P.email)}</strong></a>
+    <a href="${esc(P.linkedin)}" target="_blank" rel="noopener"><span class="mono">LinkedIn · opens in a new tab</span><strong>${esc(P.linkedinLabel)}</strong></a>
+    <a href="#home"><span class="mono">Location</span><strong>${esc(P.location)}</strong></a>`;
+  $('#contactForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const f = e.target, name = f.elements.name.value.trim(), msg = f.elements.message.value.trim();
+    const subject = 'Access request from ' + name, body = msg + '\n\n' + name;
+    const to = encodeURIComponent(P.email), su = encodeURIComponent(subject), bd = encodeURIComponent(body);
+    // A mailto: link only works when the visitor has a desktop email app set up. Many people use
+    // webmail, so the form also offers Gmail, Outlook and a copy button as other ways to send.
+    $('#altGmail').href = `https://mail.google.com/mail/?view=cm&fs=1&to=${to}&su=${su}&body=${bd}`;
+    $('#altOutlook').href = `https://outlook.live.com/mail/0/deeplink/compose?to=${to}&subject=${su}&body=${bd}`;
+    $('#altCopy').onclick = () => copyText(`To: ${P.email}\nSubject: ${subject}\n\n${body}`, 'Message copied. Paste it into any email.');
+    $('#formAlt').hidden = false;
+    location.href = `mailto:${P.email}?subject=${su}&body=${bd}`;
+    toast('Request drafted. If no email app opens, use the options below the form.'); Sound.grant();
+  });
+  // the email link also copies the address, so it is useful even without an email app
+  $('#contactLinks a[href^="mailto:"]').addEventListener('click', () => copyText(P.email, 'Email address copied.'));
+});
+
+/* =====================================================================================
+   THE ROLE-MAP GRAPH (canvas). Nodes are generated from the data object, so new skills,
+   projects, certifications and roadmap items appear automatically.
+   ===================================================================================== */
+const Graph = { nodes: [], cam: { x: 0, y: 0, z: 1 }, camTo: { x: 0, y: 0, z: 1 }, mouse: { x: -9999, y: -9999 }, open: false, current: 'home', col: {}, W: 0, H: 0, dirty: true };
+safe('graph', () => {
+  const cv = $('#graph'), ctx = cv.getContext('2d'), G = Graph;
+  const N = (o) => Object.assign({ bx: 0, by: 0, sx: 0, sy: 0, ox: 0, oy: 0, heat: 0, ph: Math.random() * 6.28, sp: 0.25 + Math.random() * 0.3, amp: 5 + Math.random() * 6 }, o);
+  const core = N({ id: 'home', type: 'core', label: 'GK · Home', target: 'home', amp: 3 });
+  G.nodes.push(core);
+  const secs = SECTIONS.slice(1).map(s => ({ id: s.id, label: s.label }));
+  if (GK.roadmap.length) secs.splice(2, 0, { id: 'roadmap', label: 'Roadmap', locked: true });   // Roadmap sits right after Skills
+  const kids = {
+    skills: GK.skills.map(s => ({ id: 's-' + s.id, type: 'skill', label: s.short || s.name, full: s.name, items: (s.items || []).map(i => i.name) })),
+    roadmap: GK.roadmap.map(r => ({ id: 'r-' + r.id, type: 'locked', label: r.short || r.name })),
+    work: GK.projects.map(p => ({ id: 'p-' + p.id, type: 'project', label: p.short || p.code })),
+    education: GK.education.map((e, i) => ({ id: 'e-' + i, type: 'skill', label: e.title })).concat((GK.certifications || []).map((c, i) => ({ id: 'c-' + i, type: 'cert', label: c.name }))),
+    offclock: [{ id: 'o-1', type: 'item', label: 'Piano' }, { id: 'o-2', type: 'item', label: 'Typing' }, { id: 'o-3', type: 'item', label: 'Shelf' }]
+  };
+  secs.forEach((s, i) => {
+    const n = N({ id: s.id, type: s.locked ? 'seclocked' : 'section', label: s.label, target: s.id, parent: core, idx: i, count: secs.length });
+    G.nodes.push(n);
+    (kids[s.id] || []).forEach((k, j, arr) => {
+      const c = N({ id: k.id, type: k.type, label: k.label, full: k.full || k.label, parent: n, k: j, kn: arr.length, depth: 1, kids: [] });
+      G.nodes.push(c);
+      (k.items || []).forEach((it, q, ar2) => { const leaf = N({ id: k.id + '-' + q, type: 'item', label: it, parent: c, k: q, kn: ar2.length, depth: 2, amp: 3 }); c.kids.push(leaf); G.nodes.push(leaf); });
+    });
+  });
+
+  // HTML buttons over the section nodes make the map keyboard and screen-reader friendly
+  const nav = $('#mapNodes');
+  G.nodes.filter(n => n.target).forEach(n => {
+    const b = document.createElement('button');
+    b.className = 'map-node' + (n.type === 'core' ? ' core' : '') + (n.type === 'seclocked' ? ' locked' : '');
+    b.innerHTML = `<span class="mono">${esc(n.label)}</span>`;
+    b.addEventListener('click', () => flyTo(n));
+    b.addEventListener('pointerenter', () => { Sound.tick(); scramble(b.firstChild, n.label, 350); });
+    nav.appendChild(b); n.btn = b;
+  });
+
+  function layout() {
+    const dpr = Math.min(2, window.devicePixelRatio || 1);
+    G.W = window.innerWidth; G.H = window.innerHeight;
+    cv.width = G.W * dpr; cv.height = G.H * dpr; G.dpr = dpr;
+    const small = G.W < 700, rx = Math.min(G.W * (small ? 0.27 : 0.36), 520), ry = Math.min(G.H * 0.3, 300);
+    const R1 = small ? 54 : 104, R2 = small ? 0 : 46;
+    G.small = small;
+    G.nodes.forEach(n => {
+      if (n.type === 'core') { n.bx = 0; n.by = 0; return; }
+      if (n.target) { n.ang = -Math.PI / 2 + n.idx / n.count * Math.PI * 2; n.bx = Math.cos(n.ang) * rx; n.by = Math.sin(n.ang) * ry; return; }
+      const p = n.parent, step = Math.min(n.depth === 1 ? 0.62 : 0.6, (n.depth === 1 ? 2.5 : 2.2) / n.kn);
+      n.ang = p.ang + (n.k - (n.kn - 1) / 2) * step;
+      // skills with many items get a wider ring, so their labels have room
+      const r = (n.depth === 1 ? R1 : R2 * (1 + Math.max(0, n.kn - 4) * 0.22)) * (1 + (n.depth === 1 ? 0.38 : 0.14) * (n.k % 2));
+      n.bx = p.bx + Math.cos(n.ang) * r; n.by = p.by + Math.sin(n.ang) * r;
+      n.hide = n.depth === 2 && small;
+    });
+    // squeeze the whole map so no node sits under the top bar or off the edge of a small window
+    let mx = 1, my = 1;
+    G.nodes.forEach(n => { if (!n.hide) { mx = Math.max(mx, Math.abs(n.bx)); my = Math.max(my, Math.abs(n.by)); } });
+    const fx = Math.min(1, (G.W / 2 - (small ? 26 : 130)) / mx), fy = Math.min(1, (G.H / 2 - 112) / my);
+    G.nodes.forEach(n => { n.bx *= fx; n.by *= fy; });
+    G.dirty = true;
+  }
+  G.colors = () => {
+    const cs = getComputedStyle(html), v = k => cs.getPropertyValue(k).trim();
+    G.col = { gold: v('--gold'), text: v('--text'), ok: v('--ok'), warn: v('--warn'), bg: v('--bg'), muted: v('--muted') };
+    G.dirty = true;
+  };
+
+  G.draw = function (t) {
+    const { W, H, cam, mouse, col } = G;
+    ctx.setTransform(G.dpr, 0, 0, G.dpr, 0, 0); ctx.clearRect(0, 0, W, H);
+    const time = RM ? 0 : t / 1000;
+    for (const n of G.nodes) {
+      const wx = n.bx + Math.sin(time * n.sp + n.ph) * n.amp, wy = n.by + Math.cos(time * n.sp * 0.8 + n.ph) * n.amp;
+      const sx = (wx - cam.x) * cam.z + W / 2, sy = (wy - cam.y) * cam.z + H / 2;
+      const dx = sx - mouse.x, dy = sy - mouse.y, d = Math.hypot(dx, dy) || 1, f = d < 160 ? (160 - d) / 160 : 0;
+      n.ox = lerp(n.ox, dx / d * f * 28, 0.1); n.oy = lerp(n.oy, dy / d * f * 28, 0.1); n.heat = lerp(n.heat, f, 0.12);
+      n.sx = sx + n.ox; n.sy = sy + n.oy;
+    }
+    // edges
+    ctx.lineWidth = 1;
+    for (const n of G.nodes) {
+      if (!n.parent || n.hide) continue;
+      const locked = n.type === 'locked' || n.type === 'seclocked';
+      ctx.globalAlpha = 0.2 + 0.6 * Math.max(n.heat, n.parent.heat);
+      ctx.strokeStyle = locked ? col.warn : (n.target ? col.gold : col.muted);
+      ctx.setLineDash(locked ? [4, 5] : []);
+      ctx.beginPath(); ctx.moveTo(n.parent.sx, n.parent.sy); ctx.lineTo(n.sx, n.sy); ctx.stroke();
+      if (n.target && !locked && !RM) {            // a pulse of "access" travelling out from the core
+        const p = (time * 0.16 + n.ph) % 1;
+        ctx.globalAlpha = 0.9 * (1 - p); ctx.fillStyle = col.gold;
+        ctx.beginPath(); ctx.arc(lerp(n.parent.sx, n.sx, p), lerp(n.parent.sy, n.sy, p), 1.8, 0, 6.29); ctx.fill();
+      }
+    }
+    ctx.setLineDash([]);
+    // nodes
+    ctx.font = '500 10.5px "JetBrains Mono", monospace';
+    for (const n of G.nodes) {
+      if (n.hide) continue;
+      const hot = n.heat, cur = n.id === G.current;
+      ctx.globalAlpha = 1;
+      if (n.type === 'core' || n.type === 'section') {
+        const r = n.type === 'core' ? 9 : 6.5;
+        if (cur || hot > 0.05) { ctx.globalAlpha = cur ? 0.22 : hot * 0.25; ctx.fillStyle = col.gold; ctx.beginPath(); ctx.arc(n.sx, n.sy, r + 9 + hot * 6, 0, 6.29); ctx.fill(); ctx.globalAlpha = 1; }
+        ctx.fillStyle = (cur || n.type === 'core') ? col.gold : col.bg; ctx.strokeStyle = col.gold; ctx.lineWidth = 2;
+        ctx.beginPath(); ctx.arc(n.sx, n.sy, r, 0, 6.29); ctx.fill(); ctx.stroke();
+      } else if (n.type === 'seclocked' || n.type === 'locked') {
+        ctx.strokeStyle = col.warn; ctx.fillStyle = col.bg; ctx.lineWidth = 1.5; ctx.setLineDash([3, 3]);
+        ctx.beginPath(); ctx.arc(n.sx, n.sy, n.type === 'locked' ? 4.5 : 6.5, 0, 6.29); ctx.fill(); ctx.stroke(); ctx.setLineDash([]);
+      } else if (n.type === 'project') {
+        ctx.fillStyle = col.text; ctx.globalAlpha = 0.7 + hot * 0.3; ctx.save(); ctx.translate(n.sx, n.sy); ctx.rotate(0.785); ctx.fillRect(-3.5, -3.5, 7, 7); ctx.restore();
+      } else {
+        ctx.fillStyle = n.type === 'item' ? col.muted : (n.type === 'cert' ? col.gold : col.ok);
+        ctx.globalAlpha = (n.type === 'item' ? 0.6 : 0.9) + hot * 0.1;
+        ctx.beginPath(); ctx.arc(n.sx, n.sy, n.type === 'item' ? 2.2 : 4, 0, 6.29); ctx.fill();
+      }
+      // small labels for child nodes: always in the open map, near the cursor otherwise
+    }
+    // Labels (not on phones, where only the section labels show). Each label gets a backing
+    // plate, stays inside the window, and steps aside if it would sit on another label.
+    if (!G.small) {
+      const placed = []; let focus = null, fh = 0.3;
+      ctx.textAlign = 'left';
+      const label = (n, a, color) => {
+        const w = ctx.measureText(n.label).width, cx = Math.cos(n.ang), up = Math.sin(n.ang) < 0, side = Math.abs(cx) > 0.45;
+        let x = side ? (cx > 0 ? n.sx + 10 : n.sx - 10 - w) : n.sx - w / 2, y = side ? n.sy + 4 : n.sy + (up ? -10 : 17);
+        x = clamp(x, 8, W - w - 8); y = clamp(y, 74, H - 12);
+        const dir = up && y > 150 ? -15 : 15;   // step away from a label already there; near the top bar, step down
+        for (let t = 0; t < 8 && placed.some(r => x < r.x + r.w + 8 && x + w + 8 > r.x && Math.abs(y - r.y) < 15); t++) y += dir;
+        placed.push({ x, y, w });
+        ctx.globalAlpha = a * 0.85; ctx.fillStyle = col.bg; ctx.fillRect(x - 4, y - 11, w + 8, 15);
+        ctx.globalAlpha = a; ctx.fillStyle = color; ctx.fillText(n.label, x, y);
+      };
+      for (const n of G.nodes) {
+        if (n.target || n.depth !== 1) continue;
+        if (n.kids && n.kids.length) { let h = n.heat; for (const k of n.kids) h = Math.max(h, k.heat); if (h > fh) { fh = h; focus = n; } }
+        const a = G.open ? 0.92 : n.heat; if (a < 0.35) continue;
+        label(n, a, n.type === 'locked' ? col.warn : col.text);
+      }
+      // The small item labels show for one skill at a time (the one nearest the cursor),
+      // each beside its own dot, so they never pile up on each other.
+      if (focus) { const a = Math.min(1, (fh - 0.3) * 5); for (const k of focus.kids) label(k, a, col.muted); }
+    }
+    ctx.globalAlpha = 1;
+    if (G.open) for (const n of G.nodes) if (n.btn) n.btn.style.transform = `translate(${n.sx.toFixed(1)}px,${n.sy.toFixed(1)}px)`;
+  };
+
+  // "Fly" the camera into a node, then land on its section
+  let flying = false;
+  function flyTo(n) {
+    if (flying) return; flying = true; Sound.click();
+    const land = () => {
+      toggleMap(false); goTo(n.target, true);
+      G.camTo = { x: 0, y: 0, z: 1 }; flying = false;
+      const h = $('#' + n.target + ' h2, #' + n.target + ' h1, #' + n.target + 'H'); if (h) h.focus({ preventScroll: true });
+      Sound.grant();
+    };
+    if (RM) return land();
+    G.camTo = { x: n.bx, y: n.by, z: 3.2 }; nav.style.opacity = 0;
+    setTimeout(land, 620);
+  }
+  function toggleMap(on) {
+    if (on === G.open) return; G.open = on;
+    html.classList.toggle('map-open', on); $('#mapLayer').hidden = !on; nav.style.opacity = 1;
+    $('#mapBtn').setAttribute('aria-expanded', on); $('#mapBtnLabel').textContent = on ? 'Close map' : 'Role map';
+    lockScroll(on);
+    if (on) { Sound.click(); G.cam.z = 0.82; const cur = G.nodes.find(n => n.id === G.current && n.btn); setTimeout(() => (cur || core).btn.focus(), 60); }
+    else $('#mapBtn').focus({ preventScroll: true });
+    G.dirty = true;
+  }
+  G.toggle = toggleMap;
+  $('#mapBtn').addEventListener('click', () => toggleMap(!G.open));
+  addEventListener('pointermove', e => { G.mouse.x = e.clientX; G.mouse.y = e.clientY; }, { passive: true });
+  html.addEventListener('mouseleave', () => { G.mouse.x = G.mouse.y = -9999; });
+  addEventListener('resize', layout);
+  layout(); G.colors();
+});
+
+/* =====================================================================================
+   SCROLL-DRIVEN SCENES: top bar, About morph, access path
+   ===================================================================================== */
+const bar = $('#bar'), pinWrap = $('#pinWrap');
+let aboutIdx = 0, pathState = null;
+
+function buildPath() {
+  const cont = $('#path'); if (!cont) return;
+  const svg = $('svg', cont), base = $('.p-base', cont), glow = $('.p-glow', cont), dot = $('.p-dot', cont), items = $$('.ms', cont);
+  const colw = parseFloat(getComputedStyle(cont).getPropertyValue('--colw')) || 84, H = cont.offsetHeight, c = colw / 2, a = colw * 0.4;
+  svg.setAttribute('viewBox', `0 0 ${colw} ${H}`); svg.setAttribute('width', colw); svg.setAttribute('height', H);
+  const ys = [0].concat(items.map(m => m.offsetTop + 28)).concat([H]);
+  let d = `M${c},0`;
+  for (let i = 0; i < ys.length - 1; i++) { const y0 = ys[i], dy = ys[i + 1] - y0, s = i % 2 ? 1 : -1; d += ` C${c + s * a},${y0 + dy * 0.33} ${c - s * a},${y0 + dy * 0.66} ${c},${ys[i + 1]}`; }
+  base.setAttribute('d', d); glow.setAttribute('d', d);
+  const total = glow.getTotalLength();
+  const lenAtY = y => { let lo = 0, hi = total; for (let i = 0; i < 14; i++) { const m = (lo + hi) / 2; if (glow.getPointAtLength(m).y < y) lo = m; else hi = m; } return lo; };
+  const marks = items.map((m, i) => ({ el: m, len: lenAtY(ys[i + 1]), pending: m.classList.contains('pending') }));
+  const live = marks.filter(m => !m.pending), maxLen = live.length ? live[live.length - 1].len : 0;
+  glow.style.strokeDasharray = total;
+  pathState = { cont, glow, dot, total, lenAtY, marks, maxLen, H };
+  updatePath();
+}
+function updatePath() {
+  const s = pathState; if (!s) return;
+  const r = s.cont.getBoundingClientRect();
+  if (r.bottom < -200 || r.top > innerHeight + 200) return;
+  const y = clamp(innerHeight * 0.62 - r.top, 0, s.H);
+  const len = RM ? s.maxLen : Math.min(s.maxLen, s.lenAtY(y));
+  s.glow.style.strokeDashoffset = s.total - len;
+  const pt = s.glow.getPointAtLength(len); s.dot.setAttribute('cx', pt.x); s.dot.setAttribute('cy', pt.y);
+  for (const m of s.marks) if (!m.pending && !m.el.classList.contains('approved') && len >= m.len - 2) { m.el.classList.add('approved'); Sound.stamp(); }
+}
+function refreshLayout() { safe('path', buildPath); }
+
+function updateAbout() {
+  if (!pinWrap) return;
+  const r = pinWrap.getBoundingClientRect(), total = r.height - innerHeight; if (total <= 0) return;
+  const n = GK.about.length, p = clamp(-r.top / total, 0, 0.9999), i = Math.floor(p * n);
+  if (i === aboutIdx) return; aboutIdx = i;
+  $$('.about-panel').forEach((el, k) => el.classList.toggle('on', k === i));
+  $$('#aboutSteps button').forEach((el, k) => el.classList.toggle('on', k === i));
+  const g = $('#aboutGhost'); g.textContent = '0' + (i + 1); g.style.transform = `translateY(${-i * 4}vh) rotate(${i * -3}deg)`;
+  Sound.tick();
+}
+safe('aboutSteps', () => $('#aboutSteps').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const r = pinWrap.getBoundingClientRect(), total = r.height - innerHeight, y = r.top + scrollY + total * ((+b.dataset.i + 0.5) / GK.about.length);
+  if (lenis) lenis.scrollTo(y); else scrollTo({ top: y, behavior: RM ? 'auto' : 'smooth' });
+}));
+
+function updateBar() {
+  const y = window.scrollY, max = document.documentElement.scrollHeight - innerHeight;
+  bar.classList.toggle('scrolled', y > 30);
+  html.classList.toggle('scrolled-page', y > innerHeight * 0.5);   // the graph fades back once you leave the hero
+  $('#progress').style.transform = `scaleX(${max > 0 ? clamp(y / max, 0, 1) : 0})`;
+  let cur = SECTIONS[0];
+  for (const s of SECTIONS) if (s.el.getBoundingClientRect().top <= innerHeight * 0.42) cur = s;
+  if (cur.id !== Graph.current) { Graph.current = cur.id; scramble($('#hereLabel'), cur.label, 380); }
+}
+function onScroll() { updateBar(); updateAbout(); updatePath(); }
+
+/* reveals */
+safe('reveal', () => {
+  const io = new IntersectionObserver(en => en.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.14, rootMargin: '0px 0px -6% 0px' });
+  $$('.reveal').forEach(el => io.observe(el));
+});
+
+/* =====================================================================================
+   HERO: typing effect, photo tilt, hidden audit log
+   ===================================================================================== */
+function startTyping() {
+  const el = $('#typed'), list = P.phrases;
+  if (RM) { el.textContent = list.join(' · '); return; }
+  let i = 0, n = 0, del = false;
+  (function tick() {
+    const w = list[i]; n += del ? -1 : 1; el.textContent = w.slice(0, n);
+    let t = del ? 34 : 70;
+    if (!del && n === w.length) { del = true; t = 1700; } else if (del && n === 0) { del = false; i = (i + 1) % list.length; t = 350; }
+    setTimeout(tick, t);
+  })();
+}
+safe('seal', () => {
+  const seal = $('#seal'), photo = $('#sealPhoto'), hero = $('#home');
+  if (FINE && !RM) {
+    hero.addEventListener('pointermove', e => {
+      const r = seal.getBoundingClientRect(), dx = (e.clientX - r.left - r.width / 2) / innerWidth, dy = (e.clientY - r.top - r.height / 2) / innerHeight;
+      photo.style.transform = `rotateY(${clamp(dx * 34, -14, 14)}deg) rotateX(${clamp(-dy * 34, -14, 14)}deg)`;
+    });
+    hero.addEventListener('pointerleave', () => { photo.style.transform = ''; });
+  }
+  let clicks = 0, ct;
+  seal.addEventListener('click', () => {            // Easter egg 3: five clicks open the audit log
+    clicks++; clearTimeout(ct); ct = setTimeout(() => { clicks = 0; }, 2200); Sound.tick();
+    photo.style.transform = 'scale(.94)'; setTimeout(() => { photo.style.transform = ''; }, 140);
+    if (clicks >= 5) { clicks = 0; openAuditLog(); }
+  });
+});
+
+/* overlays share one "close the top thing" stack so Esc always works */
+const layers = [];
+function openOverlay(el, onClose) {
+  document.body.appendChild(el); lockScroll(true);
+  const prev = document.activeElement;
+  const close = () => { const i = layers.indexOf(close); if (i < 0) return; layers.splice(i, 1); el.remove(); lockScroll(false); if (onClose) onClose(); if (prev && prev.focus) prev.focus({ preventScroll: true }); };
+  layers.push(close); return close;
+}
+
+function openAuditLog() {
+  const el = document.createElement('div'); el.className = 'overlay'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', 'Hidden audit log'); el.setAttribute('data-lenis-prevent', '');
+  el.innerHTML = `<div class="log-box"><h2><span>Audit log unlocked · user GK</span><button aria-label="Close audit log">×</button></h2>
+    <div class="log-grid"><div class="log-lines"></div>
+    <figure><img src="${esc(P.candid)}" alt="${esc(P.candidAlt)}" loading="lazy">attachment: candid.jpeg</figure></div></div>`;
+  const close = openOverlay(el);
+  $('button', el).addEventListener('click', close); $('button', el).focus();
+  el.addEventListener('click', e => { if (e.target === el) close(); });
+  Sound.grant();
+  const box = $('.log-lines', el);
+  (async () => { for (const line of GK.auditLog) { const p = document.createElement('p'); box.appendChild(p); await scramble(p, line, 520); Sound.tick(); } })();
+}
+
+/* =====================================================================================
+   EASTER EGGS 1 and 2: the SOD scan and Firefighter mode
+   ===================================================================================== */
+let sodOpen = false;
+async function sodScan() {
+  if (sodOpen) return; sodOpen = true;
+  // one box per rule in GK.sodRules, coded by process area: P2P-01, P2P-02, O2C-01 ...
+  const rules = []; (GK.sodRules || []).forEach(g => g.rules.forEach((r, i) => rules.push({ code: g.code + '-' + String(i + 1).padStart(2, '0'), text: r })));
+  const cells = rules.length;
+  const el = document.createElement('div'); el.className = 'overlay'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', 'Segregation of duties scan'); el.setAttribute('data-lenis-prevent', '');
+  el.innerHTML = `<div class="sod-box"><p>Segregation of duties conflict scan</p>
+    <div class="sod-grid">${rules.map((r, i) => `<button type="button" data-i="${i}" aria-label="${esc(r.code + ': ' + r.text)}"><b aria-hidden="true">·</b>${esc(r.code)}</button>`).join('')}</div>
+    <p class="sod-count" aria-hidden="true">Rules checked 0/${cells}</p><p class="sod-rule" aria-live="polite"></p>
+    <div class="sod-title" aria-live="assertive"></div><p>Click outside the grid or press Esc to close</p></div>`;
+  const close = openOverlay(el, () => { sodOpen = false; $$('.confetti').forEach(c => c.remove()); });
+  const grid = $$('.sod-grid button', el), count = $('.sod-count', el), line = $('.sod-rule', el);
+  let scanning = true;
+  // hover, focus or tap a box to read the rule it stands for
+  const show = b => { if (scanning || !b) return; const r = rules[+b.dataset.i]; grid.forEach(g => g.classList.toggle('on', g === b)); line.textContent = `${r.code} · ${r.text} · no conflict`; };
+  el.addEventListener('pointerover', e => show(e.target.closest('.sod-grid button')));
+  el.addEventListener('focusin', e => show(e.target.closest('.sod-grid button')));
+  el.addEventListener('click', e => { const b = e.target.closest('.sod-grid button'); if (b) show(b); else close(); });
+  for (let i = 0; i < grid.length; i++) {
+    if (!sodOpen) return;
+    grid[i].firstChild.textContent = '✓'; grid[i].classList.add('ok'); count.textContent = `Rules checked ${i + 1}/${cells}`;
+    line.textContent = `${rules[i].code} · ${rules[i].text}`;
+    if (i % 3 === 0) Sound.tick();
+    if (!RM) await wait(75);
+  }
+  if (!sodOpen) return;
+  scanning = false; line.textContent = 'Hover or tap any rule to see what was checked.';
+  await scramble($('.sod-title', el), 'No segregation of duties conflicts found', 900);
+  Sound.grant();
+  if (!RM && sodOpen) for (let i = 0; i < 44; i++) {
+    const c = document.createElement('i'); c.className = 'confetti';
+    c.style.cssText = `background:${['#D4A94F', '#5FD3A0', '#E9E6DC'][i % 3]};--x:${(Math.random() - 0.5) * 90}vw;--y:${(Math.random() - 0.2) * 80}vh;--rot:${Math.random() * 900}deg;animation-delay:${Math.random() * 0.15}s`;
+    document.body.appendChild(c); setTimeout(() => c.remove(), 2200);
+  }
+}
+
+let ffTimer = null;
+function firefighter() {
+  if (ffTimer) return;
+  let s = 60; const sec = $('#ffSec'); sec.textContent = s;
+  html.dataset.mode = 'firefighter'; $('#ffBanner').hidden = false; Graph.colors && Graph.colors(); Sound.alarm();
+  ffTimer = setInterval(() => { s--; sec.textContent = s; if (s <= 0) revoke(); }, 1000);
+}
+function revoke() {
+  if (!ffTimer) return; clearInterval(ffTimer); ffTimer = null;
+  delete html.dataset.mode; $('#ffBanner').hidden = true; Graph.colors && Graph.colors();
+  toast('Emergency access revoked. Session logged.');
+}
+$('#ffRevoke').addEventListener('click', revoke);
+
+const KONAMI = 'ArrowUp,ArrowUp,ArrowDown,ArrowDown,ArrowLeft,ArrowRight,ArrowLeft,ArrowRight,b,a';
+let kseq = [], sbuf = '';
+addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    if (layers.length) layers[layers.length - 1]();
+    else if (!$('#chat').hidden) toggleChat(false);
+    else if (Graph.open) Graph.toggle(false);
+    return;
+  }
+  const t = e.target;
+  if (/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName) || t.isContentEditable || e.ctrlKey || e.metaKey || e.altKey) return;
+  kseq.push(e.key.length === 1 ? e.key.toLowerCase() : e.key); kseq = kseq.slice(-10);
+  if (kseq.join(',') === KONAMI) { kseq = []; firefighter(); }
+  if (e.key.length === 1) { sbuf = (sbuf + e.key.toLowerCase()).slice(-3); if (sbuf === 'sod') { sbuf = ''; sodScan(); } }
+});
+
+/* =====================================================================================
+   ASK GK: the terminal chatbot
+   ===================================================================================== */
+/* -------------------------------------------------------------------------------------
+   PLUG A REAL AI MODEL IN HERE LATER.
+   1. Create a small serverless function (Vercel, Netlify, Cloudflare Workers) that accepts
+      POST { "question": "..." } and returns { "answer": "..." }.
+   2. Keep the model API key in that function's environment variables ONLY.
+      Never put an API key in this file: anything here is public.
+   3. Give the model the same rules as the guards below (no employer or client names,
+      no salary, notice period or availability, GK-only topics).
+   4. Put the function's URL in CHAT_ENDPOINT. The local knowledge base stays as a fallback.
+   ------------------------------------------------------------------------------------- */
+const CHAT_ENDPOINT = '';   // e.g. '/api/ask-gk'
+
+function matchKeys(s, keys) { let sc = 0; for (const k of keys) if (s.includes(' ' + k)) sc += k.includes(' ') ? 3 : (k.length > 3 ? 2 : 1); return sc; }
+function localReply(q) {
+  const C = GK.chatbot, s = ' ' + q.toLowerCase().replace(/[^a-z0-9&.\-/ ]/g, ' ').replace(/[.?!]+(\s|$)/g, ' ').replace(/\s+/g, ' ') + ' ';
+  let best = null, top = 0;
+  for (const it of C.intents) { const sc = matchKeys(s, it.keys); if (sc > top) { top = sc; best = it; } }
+  return best || C.fallback;
+}
+function guardReply(q) {
+  const s = ' ' + q.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ') + ' ';
+  for (const g of GK.chatbot.guards) if (matchKeys(s, g.keys)) return g;
+  return null;
+}
+async function getReply(q) {
+  const g = guardReply(q); if (g) return g;                 // guards always win, even with a real model
+  if (CHAT_ENDPOINT) {
+    try {
+      const r = await fetch(CHAT_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ question: q }) });
+      if (r.ok) { const j = await r.json(); if (j && j.answer) return { a: String(j.answer) }; }
+    } catch (e) { /* fall through to the local knowledge base */ }
+  }
+  return localReply(q);
+}
+
+const chat = $('#chat'), chatLog = $('#chatLog');
+let chatBusy = false, chatInit = false;
+function addMsg(cls, text) { const p = document.createElement('p'); p.className = 'msg ' + cls; p.textContent = text || ''; chatLog.appendChild(p); chatLog.scrollTop = chatLog.scrollHeight; return p; }
+async function typeMsg(reply) {
+  const p = addMsg('bot', ''), text = reply.a;
+  if (RM) p.textContent = text;
+  else {
+    const step = Math.max(1, Math.ceil(text.length / 90));
+    for (let i = 0; i <= text.length; i += step) { p.textContent = text.slice(0, i) + '█'; chatLog.scrollTop = chatLog.scrollHeight; await wait(16); }
+    p.textContent = text;
+  }
+  if (reply.go && document.getElementById(reply.go)) {
+    const b = document.createElement('button'); b.type = 'button'; b.textContent = 'open section →';
+    b.addEventListener('click', () => { if (innerWidth < 700) toggleChat(false); goTo(reply.go); });
+    p.appendChild(document.createElement('br')); p.appendChild(b);
+  }
+  chatLog.scrollTop = chatLog.scrollHeight;
+}
+async function ask(q) {
+  q = q.trim(); if (!q || chatBusy) return; chatBusy = true;
+  addMsg('user', q); Sound.click();
+  const dots = addMsg('bot', '...');
+  const [reply] = await Promise.all([getReply(q), wait(RM ? 0 : 450)]);
+  dots.remove(); await typeMsg(reply); Sound.tick(); chatBusy = false;
+}
+function toggleChat(on) {
+  chat.hidden = !on; $('#chatFab').setAttribute('aria-expanded', on); $('#chatFab').textContent = on ? '× Close' : '>_ Ask GK';
+  if (on) {
+    Sound.click();
+    if (!chatInit) {
+      chatInit = true; typeMsg({ a: GK.chatbot.greeting });
+      $('#chatChips').innerHTML = GK.chatbot.chips.map(c => `<button type="button">${esc(c)}</button>`).join('');
+    }
+    setTimeout(() => $('#chatInput').focus(), 80);
+  } else $('#chatFab').focus({ preventScroll: true });
+}
+$('#chatFab').addEventListener('click', () => toggleChat(chat.hidden));
+$('#chatClose').addEventListener('click', () => toggleChat(false));
+$('#chatChips').addEventListener('click', e => { const b = e.target.closest('button'); if (b) ask(b.textContent); });
+$('#chatForm').addEventListener('submit', e => { e.preventDefault(); const i = $('#chatInput'); ask(i.value); i.value = ''; });
+
+/* =====================================================================================
+   THEME, SOUND, CURSOR, MAGNETIC BUTTONS
+   ===================================================================================== */
+safe('theme', () => {
+  const btn = $('#themeBtn'), mq = matchMedia('(prefers-color-scheme: dark)');
+  const isDark = () => (html.dataset.theme || (mq.matches ? 'dark' : 'light')) === 'dark';
+  const paint = () => { btn.innerHTML = isDark() ? ICON.sun : ICON.moon; Graph.colors && Graph.colors(); };
+  btn.addEventListener('click', () => { const next = isDark() ? 'light' : 'dark'; html.dataset.theme = next; store.set('gk-theme', next); Sound.click(); paint(); });
+  mq.addEventListener && mq.addEventListener('change', paint);
+  paint();
+});
+safe('sound', () => {
+  const btn = $('#soundBtn');
+  const paint = () => { btn.innerHTML = Sound.on ? ICON.soundOn : ICON.soundOff; btn.setAttribute('aria-pressed', Sound.on); btn.setAttribute('aria-label', Sound.on ? 'Interface sounds are on. Turn off' : 'Interface sounds are off. Turn on'); };
+  btn.addEventListener('click', () => { Sound.on = !Sound.on; paint(); if (Sound.on) Sound.grant(); toast(Sound.on ? 'Interface sounds on' : 'Interface sounds off'); });
+  paint();
+});
+
+const Cur = { x: -100, y: -100, gx: -100, gy: -100, el: $('.cur'), glow: $('.cur-glow'), on: false };
+safe('cursor', () => {
+  if (!FINE) return;
+  html.classList.add('has-cursor');
+  addEventListener('pointermove', e => {
+    if (e.pointerType && e.pointerType !== 'mouse') return;
+    Cur.x = e.clientX; Cur.y = e.clientY;
+    if (!Cur.on) { Cur.on = true; Cur.gx = Cur.x; Cur.gy = Cur.y; Cur.el.classList.add('live'); Cur.glow.classList.add('live'); }
+    const t = e.target, zone = t.closest && t.closest('[data-cursor]');
+    if (zone) Cur.el.dataset.ctx = zone.dataset.cursor; else delete Cur.el.dataset.ctx;
+    Cur.el.classList.toggle('hot', !!(t.closest && t.closest('a, button, [role="switch"], label')));
+    Cur.el.classList.toggle('text', !!(t.closest && t.closest('input, textarea')));
+  }, { passive: true });
+  html.addEventListener('mouseleave', () => { Cur.on = false; Cur.el.classList.remove('live'); Cur.glow.classList.remove('live'); });
+});
+safe('magnetic', () => {
+  if (!FINE || RM) return;
+  $$('.magnetic').forEach(el => {
+    el.addEventListener('pointermove', e => { const r = el.getBoundingClientRect(); el.style.transform = `translate(${((e.clientX - r.left - r.width / 2) * 0.28).toFixed(1)}px, ${((e.clientY - r.top - r.height / 2) * 0.34).toFixed(1)}px)`; });
+    el.addEventListener('pointerleave', () => { el.style.transform = ''; });
+    el.addEventListener('pointerenter', () => Sound.tick());
+  });
+});
+/* text that scrambles and resolves on hover */
+safe('hoverScramble', () => {
+  if (!FINE || RM) return;
+  $$('.btn, .eyebrow span, .foot nav a').forEach(el => {
+    if (el.children.length) return;
+    const text = el.textContent; el.setAttribute('aria-label', text);
+    el.addEventListener('pointerenter', () => scramble(el, text, 420));
+  });
+});
+
+/* =====================================================================================
+   BOOT SEQUENCE: the access request, risk scan and shutter
+   ===================================================================================== */
+let booted = false;
+function finishBoot(instant) {
+  if (booted) return; booted = true;
+  const boot = $('#boot');
+  try { sessionStorage.setItem('gk-boot', '1'); } catch (e) {}
+  document.body.classList.add('ready'); lockScroll(false); startTyping();
+  if (instant) { boot.remove(); return; }
+  boot.classList.add('open'); Sound.grant();
+  setTimeout(() => boot.remove(), 1150);
+}
+async function runBoot() {
+  const boot = $('#boot');
+  lockScroll(true);
+  if (html.classList.contains('no-boot')) return finishBoot(true);
+  const skip = $('#bootSkip'); skip.addEventListener('click', () => finishBoot(false)); skip.focus({ preventScroll: true });
+  const L = id => $('#' + id);
+  await wait(250); if (booted) return;
+  await scramble(L('bootL1'), '> ACCESS REQUEST RECEIVED · USER: VISITOR', 600); if (booted) return;
+  await scramble(L('bootL2'), '> TARGET PROFILE:', 350); if (booted) return;
+  await scramble(L('bootName'), P.name.toUpperCase(), 1500); if (booted) return;
+  const checks = ['Checking role assignments', 'Scanning critical access', 'Analysing segregation of duties', 'Validating mitigating controls'];
+  const t0 = performance.now(), dur = 1700, barEl = L('bootBar');
+  await new Promise(res => (function step(now) {
+    if (booted) return res();
+    const p = Math.min(1, (now - t0) / dur);
+    barEl.style.transform = `scaleX(${p})`;
+    L('bootL3').textContent = `> RISK ANALYSIS: ${checks[Math.min(checks.length - 1, Math.floor(p * checks.length))].toUpperCase()} ${Math.round(p * 100)}%`;
+    if (p < 1) requestAnimationFrame(step); else res();
+  })(t0));
+  if (booted) return;
+  await scramble(L('bootRes'), '0 conflicts found · access granted', 600); if (booted) return;
+  await wait(650);
+  finishBoot(false);
+}
+
+/* =====================================================================================
+   MAIN LOOP: one requestAnimationFrame drives Lenis, the graph, the cursor and scroll scenes
+   ===================================================================================== */
+let lastY = -1, lastW = 0, lastH = 0;
+function frame(t) {
+  if (lenis) lenis.raf(t);
+  const y = window.scrollY;
+  if (y !== lastY) { lastY = y; onScroll(); }
+  if (innerWidth !== lastW || innerHeight !== lastH) { lastW = innerWidth; lastH = innerHeight; refreshLayout(); onScroll(); }
+  const G = Graph;
+  if (G.draw) {
+    const k = RM ? 1 : 0.085;
+    G.cam.x = lerp(G.cam.x, G.camTo.x, k); G.cam.y = lerp(G.cam.y, G.camTo.y, k); G.cam.z = lerp(G.cam.z, G.camTo.z, k);
+    G.draw(t);
+  }
+  if (Cur.on) {
+    Cur.gx = lerp(Cur.gx, Cur.x, 0.14); Cur.gy = lerp(Cur.gy, Cur.y, 0.14);
+    Cur.el.style.transform = `translate(${Cur.x}px,${Cur.y}px)`;
+    Cur.glow.style.transform = `translate(${Cur.gx.toFixed(1)}px,${Cur.gy.toFixed(1)}px)`;
+  }
+  requestAnimationFrame(frame);   // browsers pause this automatically in hidden tabs
+}
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(refreshLayout);
+window.addEventListener('load', refreshLayout);
+
+refreshLayout();
+requestAnimationFrame(frame);
+runBoot();
+});
+</script>
+</body>
+</html>
