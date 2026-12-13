@@ -117,7 +117,7 @@ const GK = {
         { name: 'PAM', desc: 'Privileged Access Management' },
         { name: 'User Campaign', desc: 'Access review campaigns' }
       ] },
-    { id: 'btp', name: 'BTP Admin and IAS/IPS', short: 'BTP · IAS/IPS', level: 2,
+    { id: 'btp', name: 'BTP Admin and IAS/IPS', short: 'BTP · IAS/IPS', level: 2, hideLevel: true,
       note: 'Administration of SAP BTP and its identity services.',
       items: [
         { name: 'IAS', desc: 'Identity Authentication Service' },
@@ -1236,7 +1236,7 @@ safe('skills', () => {
   $('#dash').innerHTML = GK.skills.map((s, i) => `
     <article class="ctrl" data-id="${esc(s.id)}">
       <div class="ctrl-top mono"><i class="led" aria-hidden="true"></i><span>CTRL-${String(i + 1).padStart(2, '0')}</span><span class="state">Operating effectively</span></div>
-      <div class="ctrl-main">${gauge(s.level || 1)}<div><h3>${esc(s.name)}</h3><span class="level mono">${esc(GK.levels[s.level || 1])}</span><p>${esc(s.note || '')}</p></div></div>
+      <div class="ctrl-main">${gauge(s.level || 1)}<div><h3>${esc(s.name)}</h3>${s.hideLevel ? '' : `<span class="level mono">${esc(GK.levels[s.level || 1])}</span>`}<p>${esc(s.note || '')}</p></div></div>
       <ul class="toggles">${(s.items || []).map((it, j) => `<li><button class="tog" role="switch" aria-checked="true" data-j="${j}"><span class="tog-track" aria-hidden="true"></span>${esc(it.name)}</button></li>`).join('')}</ul>
       <p class="readout mono" aria-live="polite">Ready. Hover a switch or run the test.</p>
       <button class="btn sm run">Run control test</button>
