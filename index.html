@@ -87,7 +87,7 @@ const GK = {
   ],
 
   /* Gauge labels for skill `level`. Shown as words, never as percentages. */
-  levels: { 1: 'Foundational', 2: 'Hands-on', 3: 'Core strength' },
+  levels: { 1: 'Foundational', 2: '', 3: 'Core strength' }, // an empty label shows no text for that level
 
   /* Current skills: each becomes a control module in the dashboard and a node in the graph. */
   skills: [
@@ -110,14 +110,14 @@ const GK = {
         { name: 'Control Design Assessment', desc: 'Checking that a control is designed to address its risk' }
       ] },
     { id: 'iag', name: 'SAP IAG', short: 'SAP IAG', level: 2,
-      note: 'Cloud Identity Access Governance, with hands-on contribution to an implementation.',
+      note: 'Cloud Identity Access Governance, including contribution to an implementation.',
       items: [
         { name: 'CBR', desc: 'Candidate Business Roles' },
         { name: 'Access Analysis', desc: 'Access risk analysis in the cloud' },
         { name: 'PAM', desc: 'Privileged Access Management' },
         { name: 'User Campaign', desc: 'Access review campaigns' }
       ] },
-    { id: 'btp', name: 'BTP Admin and IAS/IPS', short: 'BTP · IAS/IPS', level: 2, hideLevel: true,
+    { id: 'btp', name: 'BTP Admin and IAS/IPS', short: 'BTP · IAS/IPS', level: 2,
       note: 'Administration of SAP BTP and its identity services.',
       items: [
         { name: 'IAS', desc: 'Identity Authentication Service' },
@@ -307,15 +307,15 @@ const GK = {
       { keys: ['process control', 'ccm', 'automated control', 'automation', 'manual control', 'vendor master', 'mdg', 'continuous control', 'mcp', 'mtoe', 'self assessment', 'self-assessment', 'control design', 'test of effectiveness'],
         a: 'On a large SAP S/4HANA programme, GK converts manual controls into automated CCM controls in SAP Process Control, around 30 so far. One example is monitoring vendor master changes that bypass MDG. He also supports Process Control across MCP, MTOE, self-assessments and control design assessments, and has contributed to a Process Control implementation.', go: 'work' },
       { keys: ['iag', 'identity access governance', 'cloud identity', 'cbr', 'candidate business', 'pam', 'privileged access', 'user campaign', 'campaign', 'access analysis'],
-        a: 'GK has hands-on experience with SAP IAG (Identity Access Governance), covering Candidate Business Roles (CBR), Access Analysis, Privileged Access Management (PAM) and User Campaigns. He has contributed to an SAP IAG implementation.', go: 'skills' },
+        a: 'GK has experience with SAP IAG (Identity Access Governance), covering Candidate Business Roles (CBR), Access Analysis, Privileged Access Management (PAM) and User Campaigns. He has contributed to an SAP IAG implementation.', go: 'skills' },
       { keys: ['btp', 'ias', 'ips', 'identity authentication', 'identity provisioning', 'business technology platform', 'cloud connector', 'cloud connect'],
-        a: 'GK has hands-on experience administering SAP BTP, including IAS (Identity Authentication), IPS (Identity Provisioning) and Cloud Connector.', go: 'skills' },
+        a: 'GK has experience administering SAP BTP, including IAS (Identity Authentication), IPS (Identity Provisioning) and Cloud Connector.', go: 'skills' },
       { keys: ['security', 'authorization', 'authorisation', 'pfcg', 'su01', 'su53', 'sm20', 'role design', 'role redesign', 'roles'],
         a: 'On the security and authorizations side, GK works with SU01, PFCG, SU53 and SM20. He redesigned the entire role structure for an Access Control support client.', go: 'skills' },
       { keys: ['fue', 'licence', 'license', 'licensing', '447', '83'],
         a: 'GK optimised FUE licensing, bringing consumption down from 447% to 83% of the contracted entitlement.', go: 'achievements' },
       { keys: ['skill', 'skills', 'expertise', 'tools', 'tech stack', 'modules', 'good at', 'speciality', 'specialty', 'strength'],
-        a: 'Core strength: SAP GRC Access Control (ARM, ARA, EAM, BRM). Hands-on: Process Control, SAP IAG (CBR, Access Analysis, PAM, User Campaign), BTP administration with IAS, IPS and Cloud Connector, and security and authorizations (SU01, PFCG, SU53, SM20).', go: 'skills' },
+        a: 'Core strength: SAP GRC Access Control (ARM, ARA, EAM, BRM). Also experienced in: Process Control, SAP IAG (CBR, Access Analysis, PAM, User Campaign), BTP administration with IAS, IPS and Cloud Connector, and security and authorizations (SU01, PFCG, SU53, SM20).', go: 'skills' },
       { keys: ['experience', 'how long', 'years', 'career', 'timeline', 'since when', 'history', 'worked'],
         a: 'GK has worked in SAP GRC since August 2024, on one continuous path: SAP GRC Consultant on Access Control, Compliance Analyst on SAP S/4HANA Process Control, and now Team Lead for a team of four.', go: 'experience' },
       { keys: ['project', 'projects', 'work', 'portfolio', 'implementation', 'implementations', 'case', 'delivered', 'support'],
@@ -1230,13 +1230,13 @@ safe('about', () => {
 const arc = (a1, a2) => { const r = 40, p = a => [50 + r * Math.cos(a * Math.PI / 180), 50 + r * Math.sin(a * Math.PI / 180)].map(n => n.toFixed(2)).join(' '); return `M${p(a1)} A${r} ${r} 0 0 1 ${p(a2)}`; };
 const NEEDLE = { 0: -80, 1: -60, 2: 0, 3: 60 };
 safe('skills', () => {
-  const gauge = lvl => `<svg class="gauge" viewBox="0 0 100 58" role="img" aria-label="Proficiency: ${esc(GK.levels[lvl] || '')}">
+  const gauge = lvl => `<svg class="gauge" viewBox="0 0 100 58" role="img" aria-label="${GK.levels[lvl] ? 'Proficiency: ' + esc(GK.levels[lvl]) : 'Proficiency gauge'}">
     <path class="seg${lvl >= 1 ? ' lit' : ''}" d="${arc(184, 236)}"/><path class="seg${lvl >= 2 ? ' lit' : ''}" d="${arc(244, 296)}"/><path class="seg${lvl >= 3 ? ' lit' : ''}" d="${arc(304, 356)}"/>
     <line class="needle" x1="50" y1="50" x2="50" y2="18"/><circle cx="50" cy="50" r="3.5"/></svg>`;
   $('#dash').innerHTML = GK.skills.map((s, i) => `
     <article class="ctrl" data-id="${esc(s.id)}">
       <div class="ctrl-top mono"><i class="led" aria-hidden="true"></i><span>CTRL-${String(i + 1).padStart(2, '0')}</span><span class="state">Operating effectively</span></div>
-      <div class="ctrl-main">${gauge(s.level || 1)}<div><h3>${esc(s.name)}</h3>${s.hideLevel ? '' : `<span class="level mono">${esc(GK.levels[s.level || 1])}</span>`}<p>${esc(s.note || '')}</p></div></div>
+      <div class="ctrl-main">${gauge(s.level || 1)}<div><h3>${esc(s.name)}</h3>${GK.levels[s.level || 1] ? `<span class="level mono">${esc(GK.levels[s.level || 1])}</span>` : ''}<p>${esc(s.note || '')}</p></div></div>
       <ul class="toggles">${(s.items || []).map((it, j) => `<li><button class="tog" role="switch" aria-checked="true" data-j="${j}"><span class="tog-track" aria-hidden="true"></span>${esc(it.name)}</button></li>`).join('')}</ul>
       <p class="readout mono" aria-live="polite">Ready. Hover a switch or run the test.</p>
       <button class="btn sm run">Run control test</button>
@@ -1288,7 +1288,7 @@ safe('skills', () => {
     } else {
       card.classList.remove('failed'); state.textContent = 'Operating effectively'; btn.textContent = 'Run control test';
       setNeedle(card, skill.level || 1);
-      say(card, `Test passed · ${GK.levels[skill.level || 1]} · operating effectively`, 'ok');
+      say(card, ['Test passed', GK.levels[skill.level || 1], 'operating effectively'].filter(Boolean).join(' · '), 'ok');
       Sound.grant();
     }
     consoleState(); card._busy = false;
